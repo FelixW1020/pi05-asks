@@ -56,3 +56,7 @@ The first round moved the question from "can the robot tell?" (no, the text can)
    failure: nearest, gap, votes, and *two opinions* (the plan looks like another trained task than the one a chat model reads in the sentence). *Counts* if AUROC is at least 0.8 and the interval of its lead
    over the best text signal, over sentences, is above zero. Also: what if every sentence is first rewritten into the trained instruction the chat model picks?
 3. **late** (279 episodes): vague sentence, answer at step 30, back to the start first. Compared with the same episodes without backing off.
+
+**The 40 harder sentences correct the first round (30 Dec 12:05, robot episodes still running).** A chat model and bge both name the right task for 40 of 40. But bge's distance, 0.99 on the first 20 rewordings, was
+mostly measuring unusual wording: with the demo's cut of 0.905 the arm would ask about 27 of these 40 clear sentences. See the table of the text signals against the harder set below.
+*Own mistakes:* importing `jobs.py` made a folder named after the first argument, which blocked a results file; Hugging Face limited the machine's requests, so stored models are now used offline.

@@ -2,7 +2,7 @@
 import json, pathlib, sys
 from goals import GOALS, TRAINED, files
 from said import KNOWN, SAID, VAGUE
-out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "runs"); out.mkdir(exist_ok=True, parents=True); T = list(TRAINED); W = "/home/ubuntu/work/asks"
+out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else "runs"); T = list(TRAINED); W = "/home/ubuntu/work/asks"
 known = {k: GOALS[k] for k in KNOWN}
 
 
@@ -10,7 +10,7 @@ def job(tag, said, i, **kw):
     b, s = files(T[i % 10]); return dict(id=f"{tag}|{said}|{i}", tag=tag, bddl=b, init=s, init_id=i, prompt=said, goals=known, max_steps=300, **kw)
 
 
-def write(name, rows): rows.sort(key=lambda r: r["bddl"]); (out / f"{name}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows)); print(name, len(rows))
+def write(name, rows): out.mkdir(exist_ok=True, parents=True); rows.sort(key=lambda r: r["bddl"]); (out / f"{name}.jsonl").write_text("".join(json.dumps(r) + "\n" for r in rows)); print(name, len(rows))
 
 
 if __name__ == "__main__":
