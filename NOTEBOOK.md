@@ -76,3 +76,7 @@ drawer" (17 to 39 %); why was not looked into. Two kinds of GPU shared this run;
 **Correction, 30 Dec 15:50: the back-off fix was already published.** Before posting, a wider search found arXiv 2611.34280 (Wuhan University and others, 25 Nov 2026). Its "retreat-and-restart" row is the same move: pi0.5 in
 LIBERO-Goal 25.0 to 97.9 % at step 20 and 14.6 to 89.6 % at step 40, 48 trials over 6 pairs. My earlier statement that it was not tested came from reading only four papers that I already knew. Main text of that paper read word for
 word, the details of its retreat only through a summary. DeRail and Causeway, read again: neither tests it. *Lesson:* search for the fix itself, not only for papers on the problem, before running a confirmation.
+
+**Video, 30 Dec 15:55.** `film.py` replays an episode, keeps its motion 60 times a second and renders it afterwards in high resolution; `make_video.py` puts two pairs together. Four runs from the back-off test were played again for it:
+all ended as counted (straight on fails, back to the start works). One differs on the way: carrying on to the stove, the arm turned it on in the counted run and did not manage to here. The two pairs were picked because they are easy to
+see, not at random.

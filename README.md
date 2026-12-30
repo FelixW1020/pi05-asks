@@ -7,7 +7,7 @@ Nothing here needs training.
 **1. If the task changes, go back to the start first.** Told a new task after 1.25 s, pi0.5 does it 36 % of the time. If the arm first opens its hand, rises and returns to where it began, 86 %.
 Opening the hand alone does nothing. All 90 pairs of tasks, pass mark written down before the run (at least 20 points better).
 
-![Side by side](docs/side-by-side.gif)
+![Straight on above, back to the start below](docs/back-to-start.gif)
 
 ![Changing the task halfway](docs/backoff.png)
 
