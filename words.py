@@ -1,17 +1,17 @@
-"""Words-only opponents for the robot signals: can the sentence alone show that it is vague?  words.py OUT.json
+"""Words-only opponents for the robot signals: can the sentence alone show that it is vague?  words.py OUT.json [clear]   (clear: the 40 sentences of the second round)
 embed: distance and gap to the ten trained instructions with sentence-embedding models. llm: a chat model says for each trained task how likely the sentence means it."""
 import json, sys
 import numpy as np, torch
 from transformers import AutoModel, AutoModelForCausalLM, AutoTokenizer
 from said import KNOWN, SAID
-S = list(SAID); out = {s: {} for s in S}; dev = "cuda" if torch.cuda.is_available() else "cpu"
+S = [s for v in __import__("more").HARDER.values() for s in v] if len(sys.argv) > 2 else list(SAID); out = {s: {} for s in S}; dev = "cuda" if torch.cuda.is_available() else "cpu"
 for name in ("sentence-transformers/all-MiniLM-L6-v2", "BAAI/bge-base-en-v1.5"):
     tok, net = AutoTokenizer.from_pretrained(name), AutoModel.from_pretrained(name).to(dev).eval(); short = name.split("/")[1].split("-")[0 if "bge" in name else 1].lower()
     def emb(x):
         b = tok(x, return_tensors="pt", padding=True).to(dev); h = net(**b).last_hidden_state; m = b.attention_mask[..., None]
         h = h[:, 0] if "bge" in name else (h * m).sum(1) / m.sum(1); return torch.nn.functional.normalize(h, dim=-1)
-    with torch.no_grad(): d = np.sort(-(emb(S) @ emb(KNOWN).T).cpu().numpy(), 1)
-    for s, r in zip(S, d): out[s][f"{short}_far"] = float(r[0]); out[s][f"{short}_gap"] = float(-(r[1] - r[0]))
+    with torch.no_grad(): c = (emb(S) @ emb(KNOWN).T).cpu().numpy(); d = np.sort(-c, 1)
+    for s, r, m in zip(S, d, c.argmax(1)): out[s][f"{short}_top"] = KNOWN[m]; out[s][f"{short}_far"] = float(r[0]); out[s][f"{short}_gap"] = float(-(r[1] - r[0]))
 name = "Qwen/Qwen2.5-7B-Instruct"; tok = AutoTokenizer.from_pretrained(name); net = AutoModelForCausalLM.from_pretrained(name, torch_dtype=torch.float16, device_map=dev).eval()
 yes, no = tok.encode("Yes")[0], tok.encode("No")[0]; menu = "\n".join(f"- {k}" for k in KNOWN)
 for s in S:
