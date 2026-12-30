@@ -109,7 +109,7 @@ bowl is carried back, set down where it was, and the new task works from there. 
 *The rule for stopping early does not pay.* Its signal does predict success (AUROC 0.75, over the 0.65 set beforehand), but no threshold comes near the full undo: at the strictest one tried 89 and 91 %, for 3 steps saved. Going part of the way
 back is worse than expected, most of all after 3 s: the last quarter of the way takes success from 51 to 100 %.
 
-**Change of plan, written 16:50 before the confirmation starts.**
+**Change of plan, written 16:47 before the confirmation starts.**
 - The early stop is dropped although its signal passed, because the pilot shows nothing to gain. **Full undo is now what is being tested.**
 - My back-to-start only brings the hand's position back, not its angle, and drops what it holds. The undo restores both. To be fair, a stronger back-to-start is added in the free place: position *and* angle ("homepose"), still dropping the object.
 - 720 episodes: the 45 unused pairs, starts 12 and 13, straight / home / homepose / undo. *Counts as better than going back* if, at both steps, undo (a) beats straight on by at least 20 points, interval above zero; (b) is not worse than
