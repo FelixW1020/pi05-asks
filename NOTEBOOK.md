@@ -46,7 +46,7 @@ If the arm first opens its hand, lifts and goes back to its start position (45 s
 Published numbers in the same scenes with the same model: DeRail (2611.28803) 34 % at step 25, 44 with its method; Causeway (2609.30913) 30 % at step 30, 61 with its method. Their protocols
 differ from mine in details. Backing off to the start is not tested in either, nor in Talk2Switch (2612.37610) or Heed (2611.41246) (read 30 Dec, two of them partly through summaries).
 
-## Second round, written 30 Dec 11:50, before any of it ran
+## Second round, written 30 Dec 11:35, before any of it ran
 The first round moved the question from "can the robot tell?" (no, the text can) to "what should it do?". Three runs, lists in `more.py`:
 
 1. **backoff** (1,440 episodes): all 90 ordered task pairs, start positions 10 and 11 (never used for corrections), corrected at step 25 and 60. Four ways: straight on; hand opens in place;
