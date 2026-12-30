@@ -130,3 +130,6 @@ back is worse than expected, most of all after 3 s: the last quarter of the way 
   the question beforehand; the comparison was on unused pairs all the same. The second round's "back to the start" (86 and 69 %) was therefore the weaker move; Li et al.'s 98 and 90 % fit the full pose.
 - Putting the held object back brings nothing measurable here: homepose drops it and does as well.
 - At step 100 the undo fails mostly where the first task was already finished (5 of 8), and it takes longer.
+
+**Second video, 30 Dec 17:50** (`make_video2.py`): one pair, three ways. Of three pairs filmed, one replayed differently (position only worked on "bowl on the stove, then wine bottle on the rack"), so it is not shown as a failure. The one shown
+was picked because the tilted wrist is easy to see, not at random.

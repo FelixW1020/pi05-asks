@@ -1,7 +1,7 @@
 # When should a robot ask, and what should it do with the answer?
 
 Physical Intelligence's open robot model [pi0.5](https://github.com/Physical-Intelligence/openpi) always does *something*. Told to "move the bowl", it puts it on the plate 10 times out of 10 and never wonders
-whether you meant the stove. This project tests what helps: 4,871 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
+whether you meant the stove. This project tests what helps: 6,176 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
 Nothing here needs training.
 
 **1. If the task changes, go back to the start first.** Told a new task after 1.25 s, pi0.5 does it 36 % of the time. If the arm first opens its hand, rises and returns to where it began, 86 %.
@@ -10,7 +10,7 @@ Opening the hand alone does nothing. All 90 pairs of tasks, pass mark written do
 **So pi0.5 can follow the new order, but struggles to start it from the middle of a move.** Same model, same words; only where the arm starts from has changed. It is not simply finishing the old task either: of the 116 misses, it completed
 the old task in 41 and neither task in 75. Going back also resets what the cameras see, so this does not separate the arm's position from its view.
 
-**The hand's angle matters as much as its place.** The return above only brings back the hand's position. On 45 pairs not used before, two starts each, turning the hand back to its starting angle as well does much better, most of all after a longer move:
+**The hand's angle matters too.** The return above only brings back the hand's position. On 45 pairs not used before, two starts each, turning the hand back to its starting angle as well does much better, most of all after a longer move:
 
 | new task after | carry straight on | back to position | back to position and angle | undo own movements |
 |---|---|---|---|---|
