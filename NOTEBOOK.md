@@ -80,3 +80,21 @@ word, the details of its retreat only through a summary. DeRail and Causeway, re
 **Video, 30 Dec 15:55.** `film.py` replays an episode, keeps its motion 60 times a second and renders it afterwards in high resolution; `make_video.py` puts two pairs together. Four runs from the back-off test were played again for it:
 all ended as counted (straight on fails, back to the start works). One differs on the way: carrying on to the stove, the arm turned it on in the counted run and did not manage to here. The two pairs were picked because they are easy to
 see, not at random.
+
+## Third round, written 30 Dec 16:06, before any of it ran: undo only as far as needed
+Going all the way back works but always costs 2.25 s, and it drops what the hand holds on the spot. Better, perhaps: play the arm's own last movements backwards, put a held object down where it was taken, and stop as soon as the
+new words count again. *The rule:* from the same view, ask pi0.5 for its plan under the old and under the new instruction. While the two plans are the same, the words are being ignored; go on backing up. When they differ, stop. This needs
+no training and only the two instructions.
+
+**Known already (searched first this time):** Backtrack (arXiv 2610.32941) plays the commands of a frozen policy backwards, hand included, when a trained head predicts failure, and stops when that head is content (for pi0.5: always 50
+steps). It reports no change of instruction. Rewind-IL (2604.16683) restarts from a stored checkpoint. 2612.32277 finds that pi0.5 follows 24 % of early and 11 % of late switches in LIBERO kitchens, and offers no fix. I found nobody who
+uses the plans under the old and new words as the rule for when to stop. That is what a few searches showed, not proof.
+
+1. **Pilot** (450 episodes): 45 of the 90 task pairs (drawn with a fixed seed), start 10, new order at step 25 or 60, undo 0, 25, 50, 75 or 100 % of the way. At the point where pi0.5 takes over again, its plans for all ten instructions are
+   saved. From this the rule's threshold is chosen, and it is checked whether the signal predicts success at all. *If it does not (AUROC under 0.65 over episodes), the rule is dropped and the best fixed share is used instead.*
+2. **Confirmation** (720 episodes): the other 45 pairs, starts 12 and 13, never used. Straight on / back to the start / full undo / undo by the rule. Everyone gets 345 steps after the new order.
+   *Counts as better than going back to the start* if, at both steps, (a) it beats straight on by at least 20 points, interval above zero; (b) the lower end of its interval against back-to-start is not under -10 points; and (c) where both
+   succeed, it is done sooner, interval below zero. Intervals over task pairs.
+
+**Building it, 30 Dec 16:10.** The first undo chased its path at double speed and then waited for the arm: 55 to 62 steps, slower than going straight home (45). Now it steers for a point 6 cm ahead on the path: 30 to 49. Seen on video: the
+bowl is carried back, set down where it was, and the new task works from there. On the four trial episodes one ended differently from run to run, so single episodes say little.
