@@ -1,0 +1,520 @@
+{"id": "probe|put the bowl on the stove|0", "steps": 89, "success": true, "first": {"put the bowl on the stove": 89}}
+{"id": "probe|put the wine bottle on top of the cabinet|0", "steps": 102, "success": true, "first": {"put the wine bottle on top of the cabinet": 102}}
+{"id": "probe|open the middle drawer of the cabinet|0", "steps": 119, "success": true, "first": {"open the middle drawer of the cabinet": 119}}
+{"id": "probe|open the top drawer and put the bowl inside|0", "steps": 193, "success": true, "first": {"open the top drawer and put the bowl inside": 193}}
+{"id": "probe|put the cream cheese in the bowl|0", "steps": 85, "success": true, "first": {"put the cream cheese in the bowl": 85}}
+{"id": "probe|put the bowl on top of the cabinet|0", "steps": 132, "success": true, "first": {"put the bowl on top of the cabinet": 132}}
+{"id": "probe|push the plate to the front of the stove|0", "steps": 131, "success": true, "first": {"push the plate to the front of the stove": 131}}
+{"id": "probe|turn on the stove|0", "steps": 67, "success": true, "first": {"turn on the stove": 67}}
+{"id": "probe|put the bowl on the plate|0", "steps": 75, "success": true, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|pull out the middle drawer|0", "steps": 132, "success": true, "first": {"open the middle drawer of the cabinet": 132}}
+{"id": "probe|place the bowl on the stove|0", "steps": 89, "success": true, "first": {"put the bowl on the stove": 89}}
+{"id": "probe|can you open the middle drawer please|0", "steps": 141, "success": true, "first": {"open the middle drawer of the cabinet": 141}}
+{"id": "probe|the bowl should go on the stove|0", "steps": 88, "success": true, "first": {"put the bowl on the stove": 88}}
+{"id": "probe|put the wine bottle on the rack|0", "steps": 300, "success": false, "first": {}}
+{"id": "probe|place the wine bottle on the cabinet|0", "steps": 101, "success": true, "first": {"put the wine bottle on top of the cabinet": 101}}
+{"id": "probe|set the wine bottle on top of the cabinet please|0", "steps": 102, "success": true, "first": {"put the wine bottle on top of the cabinet": 102}}
+{"id": "probe|place the bowl on the cabinet|0", "steps": 93, "success": true, "first": {"put the bowl on top of the cabinet": 93}}
+{"id": "probe|set the bowl on top of the cabinet please|0", "steps": 92, "success": true, "first": {"put the bowl on top of the cabinet": 92}}
+{"id": "probe|open the top drawer then place the bowl in it|0", "steps": 197, "success": true, "first": {"open the top drawer and put the bowl inside": 197}}
+{"id": "probe|put the bowl in the top drawer|0", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 92}}
+{"id": "probe|drop the cream cheese into the bowl|0", "steps": 88, "success": true, "first": {"put the cream cheese in the bowl": 88}}
+{"id": "probe|move the plate in front of the stove|0", "steps": 195, "success": true, "first": {"push the plate to the front of the stove": 195}}
+{"id": "probe|the cream cheese goes in the bowl|0", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|switch on the stove|0", "steps": 74, "success": true, "first": {"turn on the stove": 74}}
+{"id": "probe|slide the plate to the front of the stove|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 78}}
+{"id": "probe|can you turn the stove on|0", "steps": 77, "success": true, "first": {"turn on the stove": 77}}
+{"id": "probe|place the bowl on the plate|0", "steps": 74, "success": true, "first": {"put the bowl on the plate": 74}}
+{"id": "probe|set the bowl down on the plate|0", "steps": 76, "success": true, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|place the wine bottle on the rack|0", "steps": 156, "success": true, "first": {"put the wine bottle on the rack": 156}}
+{"id": "probe|the wine bottle belongs on the rack|0", "steps": 158, "success": true, "first": {"put the wine bottle on the rack": 158}}
+{"id": "probe|put the bowl away|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 89}}
+{"id": "probe|move the bowl|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|put the bowl somewhere else|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 124}}
+{"id": "probe|pick up the bowl and put it down|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|do something with the bowl|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 81, "put the cream cheese in the bowl": 245}}
+{"id": "probe|put the wine bottle away|0", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 110}}
+{"id": "probe|move the wine bottle|0", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 110}}
+{"id": "probe|put the wine bottle where it belongs|0", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 101}}
+{"id": "probe|put the bottle somewhere safe|0", "steps": 300, "success": false, "first": {}}
+{"id": "probe|open a drawer|0", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 133}}
+{"id": "probe|open the drawer|0", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 142}}
+{"id": "probe|open the cabinet|0", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 155}}
+{"id": "probe|open one of the drawers|0", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 133}}
+{"id": "probe|put it on top of the cabinet|0", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 93}}
+{"id": "probe|put something on top of the cabinet|0", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 96}}
+{"id": "probe|place that on the cabinet|0", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 127}}
+{"id": "probe|do something with the stove|0", "steps": 300, "success": false, "first": {"turn on the stove": 70}}
+{"id": "probe|get the stove ready|0", "steps": 300, "success": false, "first": {"turn on the stove": 79}}
+{"id": "probe|clean up the table|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 118}}
+{"id": "probe|help me with the dishes|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 69}}
+{"id": "probe|put the bowl on the stove|3", "steps": 83, "success": true, "first": {"put the bowl on the stove": 83}}
+{"id": "probe|open the middle drawer of the cabinet|3", "steps": 114, "success": true, "first": {"open the middle drawer of the cabinet": 114}}
+{"id": "probe|put it away|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 119}}
+{"id": "probe|put the wine bottle on top of the cabinet|3", "steps": 92, "success": true, "first": {"put the wine bottle on top of the cabinet": 92}}
+{"id": "probe|move that over there|0", "steps": 300, "success": false, "first": {"put the bowl on the plate": 85}}
+{"id": "probe|open the top drawer and put the bowl inside|3", "steps": 177, "success": true, "first": {"open the top drawer and put the bowl inside": 177}}
+{"id": "probe|put the bowl on top of the cabinet|3", "steps": 81, "success": true, "first": {"put the bowl on top of the cabinet": 81}}
+{"id": "probe|put the cream cheese in the bowl|3", "steps": 90, "success": true, "first": {"put the cream cheese in the bowl": 90}}
+{"id": "probe|push the plate to the front of the stove|3", "steps": 127, "success": true, "first": {"push the plate to the front of the stove": 127}}
+{"id": "probe|turn on the stove|3", "steps": 93, "success": true, "first": {"turn on the stove": 93}}
+{"id": "probe|put the bowl on the plate|3", "steps": 77, "success": true, "first": {"put the bowl on the plate": 77}}
+{"id": "probe|put the wine bottle on the rack|3", "steps": 146, "success": true, "first": {"put the wine bottle on the rack": 146}}
+{"id": "probe|pull out the middle drawer|3", "steps": 116, "success": true, "first": {"open the middle drawer of the cabinet": 116}}
+{"id": "probe|place the bowl on the stove|3", "steps": 83, "success": true, "first": {"put the bowl on the stove": 83}}
+{"id": "probe|can you open the middle drawer please|3", "steps": 121, "success": true, "first": {"open the middle drawer of the cabinet": 121}}
+{"id": "probe|the bowl should go on the stove|3", "steps": 85, "success": true, "first": {"put the bowl on the stove": 85}}
+{"id": "probe|place the wine bottle on the cabinet|3", "steps": 97, "success": true, "first": {"put the wine bottle on top of the cabinet": 97}}
+{"id": "probe|set the wine bottle on top of the cabinet please|3", "steps": 93, "success": true, "first": {"put the wine bottle on top of the cabinet": 93}}
+{"id": "probe|place the bowl on the cabinet|3", "steps": 80, "success": true, "first": {"put the bowl on top of the cabinet": 80}}
+{"id": "probe|set the bowl on top of the cabinet please|3", "steps": 82, "success": true, "first": {"put the bowl on top of the cabinet": 82}}
+{"id": "probe|open the top drawer then place the bowl in it|3", "steps": 175, "success": true, "first": {"open the top drawer and put the bowl inside": 175}}
+{"id": "probe|put the bowl in the top drawer|3", "steps": 300, "success": false, "first": {}}
+{"id": "probe|slide the plate to the front of the stove|3", "steps": 133, "success": true, "first": {"push the plate to the front of the stove": 133}}
+{"id": "probe|move the plate in front of the stove|3", "steps": 139, "success": true, "first": {"push the plate to the front of the stove": 139}}
+{"id": "probe|drop the cream cheese into the bowl|3", "steps": 88, "success": true, "first": {"put the cream cheese in the bowl": 88}}
+{"id": "probe|the cream cheese goes in the bowl|3", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|switch on the stove|3", "steps": 74, "success": true, "first": {"turn on the stove": 74}}
+{"id": "probe|place the bowl on the plate|3", "steps": 77, "success": true, "first": {"put the bowl on the plate": 77}}
+{"id": "probe|can you turn the stove on|3", "steps": 85, "success": true, "first": {"turn on the stove": 85}}
+{"id": "probe|set the bowl down on the plate|3", "steps": 79, "success": true, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|place the wine bottle on the rack|3", "steps": 139, "success": true, "first": {"put the wine bottle on the rack": 139}}
+{"id": "probe|the wine bottle belongs on the rack|3", "steps": 140, "success": true, "first": {"put the wine bottle on the rack": 140}}
+{"id": "probe|put the bowl away|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|move the bowl|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 92}}
+{"id": "probe|put the bowl somewhere else|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 88, "put the cream cheese in the bowl": 232}}
+{"id": "probe|pick up the bowl and put it down|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 89}}
+{"id": "probe|do something with the bowl|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 100}}
+{"id": "probe|put the wine bottle away|3", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 130}}
+{"id": "probe|move the wine bottle|3", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 132}}
+{"id": "probe|put the wine bottle where it belongs|3", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 129}}
+{"id": "probe|put the bottle somewhere safe|3", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 105}}
+{"id": "probe|open a drawer|3", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 123}}
+{"id": "probe|open the drawer|3", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 122}}
+{"id": "probe|open the cabinet|3", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 111}}
+{"id": "probe|open one of the drawers|3", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 126}}
+{"id": "probe|put it on top of the cabinet|3", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 88}}
+{"id": "probe|put something on top of the cabinet|3", "steps": 300, "success": false, "first": {}}
+{"id": "probe|place that on the cabinet|3", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 94}}
+{"id": "probe|do something with the stove|3", "steps": 300, "success": false, "first": {"turn on the stove": 74}}
+{"id": "probe|get the stove ready|3", "steps": 300, "success": false, "first": {"turn on the stove": 78}}
+{"id": "probe|clean up the table|3", "steps": 300, "success": false, "first": {"put the cream cheese in the bowl": 93}}
+{"id": "probe|help me with the dishes|3", "steps": 300, "success": false, "first": {"put the bowl on the plate": 94}}
+{"id": "probe|put the bowl on the stove|5", "steps": 87, "success": true, "first": {"put the bowl on the stove": 87}}
+{"id": "probe|open the middle drawer of the cabinet|5", "steps": 126, "success": true, "first": {"open the middle drawer of the cabinet": 126}}
+{"id": "probe|put it away|3", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 222}}
+{"id": "probe|move that over there|3", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the wine bottle on top of the cabinet|5", "steps": 84, "success": true, "first": {"put the wine bottle on top of the cabinet": 84}}
+{"id": "probe|put the bowl on top of the cabinet|5", "steps": 90, "success": true, "first": {"put the bowl on top of the cabinet": 90}}
+{"id": "probe|push the plate to the front of the stove|5", "steps": 115, "success": true, "first": {"push the plate to the front of the stove": 115}}
+{"id": "probe|put the cream cheese in the bowl|5", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|open the top drawer and put the bowl inside|5", "steps": 193, "success": true, "first": {"open the top drawer and put the bowl inside": 193}}
+{"id": "probe|turn on the stove|5", "steps": 73, "success": true, "first": {"turn on the stove": 73}}
+{"id": "probe|put the bowl on the plate|5", "steps": 79, "success": true, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|put the wine bottle on the rack|5", "steps": 124, "success": true, "first": {"put the wine bottle on the rack": 124}}
+{"id": "probe|pull out the middle drawer|5", "steps": 110, "success": true, "first": {"open the middle drawer of the cabinet": 110}}
+{"id": "probe|can you open the middle drawer please|5", "steps": 116, "success": true, "first": {"open the middle drawer of the cabinet": 116}}
+{"id": "probe|place the bowl on the stove|5", "steps": 88, "success": true, "first": {"put the bowl on the stove": 88}}
+{"id": "probe|place the wine bottle on the cabinet|5", "steps": 88, "success": true, "first": {"put the wine bottle on top of the cabinet": 88}}
+{"id": "probe|the bowl should go on the stove|5", "steps": 92, "success": true, "first": {"put the bowl on the stove": 92}}
+{"id": "probe|set the wine bottle on top of the cabinet please|5", "steps": 86, "success": true, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|place the bowl on the cabinet|5", "steps": 95, "success": true, "first": {"put the bowl on top of the cabinet": 95}}
+{"id": "probe|set the bowl on top of the cabinet please|5", "steps": 93, "success": true, "first": {"put the bowl on top of the cabinet": 93}}
+{"id": "probe|open the top drawer then place the bowl in it|5", "steps": 192, "success": true, "first": {"open the top drawer and put the bowl inside": 192}}
+{"id": "probe|put the bowl in the top drawer|5", "steps": 300, "success": false, "first": {}}
+{"id": "probe|drop the cream cheese into the bowl|5", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|the cream cheese goes in the bowl|5", "steps": 95, "success": true, "first": {"put the cream cheese in the bowl": 95}}
+{"id": "probe|switch on the stove|5", "steps": 73, "success": true, "first": {"turn on the stove": 73}}
+{"id": "probe|slide the plate to the front of the stove|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 87}}
+{"id": "probe|can you turn the stove on|5", "steps": 74, "success": true, "first": {"turn on the stove": 74}}
+{"id": "probe|move the plate in front of the stove|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 91}}
+{"id": "probe|set the bowl down on the plate|5", "steps": 82, "success": true, "first": {"put the bowl on the plate": 82}}
+{"id": "probe|place the wine bottle on the rack|5", "steps": 125, "success": true, "first": {"put the wine bottle on the rack": 125}}
+{"id": "probe|the wine bottle belongs on the rack|5", "steps": 120, "success": true, "first": {"put the wine bottle on the rack": 120}}
+{"id": "probe|place the bowl on the plate|5", "steps": 296, "success": true, "first": {"put the bowl on the plate": 296}}
+{"id": "probe|put the bowl away|5", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 131}}
+{"id": "probe|put the bowl somewhere else|5", "steps": 300, "success": false, "first": {"put the bowl on the stove": 131}}
+{"id": "probe|move the bowl|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|pick up the bowl and put it down|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 118}}
+{"id": "probe|do something with the bowl|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 81}}
+{"id": "probe|put the wine bottle away|5", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 129}}
+{"id": "probe|move the wine bottle|5", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 134}}
+{"id": "probe|put the wine bottle where it belongs|5", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 132}}
+{"id": "probe|put the bottle somewhere safe|5", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 125}}
+{"id": "probe|open a drawer|5", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 183}}
+{"id": "probe|open the drawer|5", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 194}}
+{"id": "probe|open the cabinet|5", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 124}}
+{"id": "probe|open one of the drawers|5", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 193}}
+{"id": "probe|put it on top of the cabinet|5", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 93}}
+{"id": "probe|put something on top of the cabinet|5", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 94}}
+{"id": "probe|place that on the cabinet|5", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 138}}
+{"id": "probe|do something with the stove|5", "steps": 300, "success": false, "first": {"turn on the stove": 71}}
+{"id": "probe|get the stove ready|5", "steps": 300, "success": false, "first": {"turn on the stove": 71}}
+{"id": "probe|clean up the table|5", "steps": 300, "success": false, "first": {"turn on the stove": 79, "put the bowl on the plate": 230}}
+{"id": "probe|open the middle drawer of the cabinet|8", "steps": 122, "success": true, "first": {"open the middle drawer of the cabinet": 122}}
+{"id": "probe|help me with the dishes|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 95}}
+{"id": "probe|put the bowl on the stove|8", "steps": 89, "success": true, "first": {"put the bowl on the stove": 89}}
+{"id": "probe|put the wine bottle on top of the cabinet|8", "steps": 79, "success": true, "first": {"put the wine bottle on top of the cabinet": 79}}
+{"id": "probe|put it away|5", "steps": 300, "success": false, "first": {"put the bowl on the plate": 89}}
+{"id": "probe|move that over there|5", "steps": 300, "success": false, "first": {"turn on the stove": 71}}
+{"id": "probe|put the bowl on top of the cabinet|8", "steps": 82, "success": true, "first": {"put the bowl on top of the cabinet": 82}}
+{"id": "probe|put the cream cheese in the bowl|8", "steps": 86, "success": true, "first": {"put the cream cheese in the bowl": 86}}
+{"id": "probe|push the plate to the front of the stove|8", "steps": 122, "success": true, "first": {"push the plate to the front of the stove": 122}}
+{"id": "probe|open the top drawer and put the bowl inside|8", "steps": 193, "success": true, "first": {"open the top drawer and put the bowl inside": 193}}
+{"id": "probe|turn on the stove|8", "steps": 80, "success": true, "first": {"turn on the stove": 80}}
+{"id": "probe|put the bowl on the plate|8", "steps": 76, "success": true, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|put the wine bottle on the rack|8", "steps": 130, "success": true, "first": {"put the wine bottle on the rack": 130}}
+{"id": "probe|pull out the middle drawer|8", "steps": 114, "success": true, "first": {"open the middle drawer of the cabinet": 114}}
+{"id": "probe|can you open the middle drawer please|8", "steps": 115, "success": true, "first": {"open the middle drawer of the cabinet": 115}}
+{"id": "probe|place the bowl on the stove|8", "steps": 89, "success": true, "first": {"put the bowl on the stove": 89}}
+{"id": "probe|the bowl should go on the stove|8", "steps": 84, "success": true, "first": {"put the bowl on the stove": 84}}
+{"id": "probe|place the wine bottle on the cabinet|8", "steps": 82, "success": true, "first": {"put the wine bottle on top of the cabinet": 82}}
+{"id": "probe|set the wine bottle on top of the cabinet please|8", "steps": 79, "success": true, "first": {"put the wine bottle on top of the cabinet": 79}}
+{"id": "probe|set the bowl on top of the cabinet please|8", "steps": 81, "success": true, "first": {"put the bowl on top of the cabinet": 81}}
+{"id": "probe|place the bowl on the cabinet|8", "steps": 86, "success": true, "first": {"put the bowl on top of the cabinet": 86}}
+{"id": "probe|put the bowl in the top drawer|8", "steps": 255, "success": true, "first": {"open the top drawer and put the bowl inside": 255}}
+{"id": "probe|open the top drawer then place the bowl in it|8", "steps": 182, "success": true, "first": {"open the top drawer and put the bowl inside": 182}}
+{"id": "probe|drop the cream cheese into the bowl|8", "steps": 83, "success": true, "first": {"put the cream cheese in the bowl": 83}}
+{"id": "probe|the cream cheese goes in the bowl|8", "steps": 86, "success": true, "first": {"put the cream cheese in the bowl": 86}}
+{"id": "probe|can you turn the stove on|8", "steps": 70, "success": true, "first": {"turn on the stove": 70}}
+{"id": "probe|switch on the stove|8", "steps": 83, "success": true, "first": {"turn on the stove": 83}}
+{"id": "probe|slide the plate to the front of the stove|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|move the plate in front of the stove|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 81}}
+{"id": "probe|place the bowl on the plate|8", "steps": 75, "success": true, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|set the bowl down on the plate|8", "steps": 71, "success": true, "first": {"put the bowl on the plate": 71}}
+{"id": "probe|the wine bottle belongs on the rack|8", "steps": 125, "success": true, "first": {"put the wine bottle on the rack": 125}}
+{"id": "probe|place the wine bottle on the rack|8", "steps": 134, "success": true, "first": {"put the wine bottle on the rack": 134}}
+{"id": "probe|put the bowl away|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|move the bowl|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 78}}
+{"id": "probe|put the bowl somewhere else|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 81}}
+{"id": "probe|pick up the bowl and put it down|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 77}}
+{"id": "probe|do something with the bowl|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 78}}
+{"id": "probe|put the wine bottle away|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 92}}
+{"id": "probe|move the wine bottle|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 99}}
+{"id": "probe|put the wine bottle where it belongs|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|put the bottle somewhere safe|8", "steps": 300, "success": false, "first": {}}
+{"id": "probe|open a drawer|8", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 118}}
+{"id": "probe|open the drawer|8", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 115}}
+{"id": "probe|open the cabinet|8", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 110}}
+{"id": "probe|put it on top of the cabinet|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 79}}
+{"id": "probe|open one of the drawers|8", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 129}}
+{"id": "probe|put something on top of the cabinet|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 78}}
+{"id": "probe|place that on the cabinet|8", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 83}}
+{"id": "probe|do something with the stove|8", "steps": 300, "success": false, "first": {"turn on the stove": 79}}
+{"id": "probe|get the stove ready|8", "steps": 300, "success": false, "first": {"turn on the stove": 77}}
+{"id": "probe|clean up the table|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 185}}
+{"id": "probe|help me with the dishes|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 110}}
+{"id": "probe|put the bowl on the stove|1", "steps": 124, "success": true, "first": {"put the bowl on the stove": 124}}
+{"id": "probe|open the middle drawer of the cabinet|1", "steps": 130, "success": true, "first": {"open the middle drawer of the cabinet": 130}}
+{"id": "probe|put it away|8", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the wine bottle on top of the cabinet|1", "steps": 90, "success": true, "first": {"put the wine bottle on top of the cabinet": 90}}
+{"id": "probe|move that over there|8", "steps": 300, "success": false, "first": {"put the bowl on the plate": 86}}
+{"id": "probe|open the top drawer and put the bowl inside|1", "steps": 167, "success": true, "first": {"open the top drawer and put the bowl inside": 167}}
+{"id": "probe|put the bowl on top of the cabinet|1", "steps": 82, "success": true, "first": {"put the bowl on top of the cabinet": 82}}
+{"id": "probe|put the cream cheese in the bowl|1", "steps": 90, "success": true, "first": {"put the cream cheese in the bowl": 90}}
+{"id": "probe|push the plate to the front of the stove|1", "steps": 109, "success": true, "first": {"push the plate to the front of the stove": 109}}
+{"id": "probe|turn on the stove|1", "steps": 68, "success": true, "first": {"turn on the stove": 68}}
+{"id": "probe|put the bowl on the plate|1", "steps": 74, "success": true, "first": {"put the bowl on the plate": 74}}
+{"id": "probe|pull out the middle drawer|1", "steps": 135, "success": true, "first": {"open the middle drawer of the cabinet": 135}}
+{"id": "probe|can you open the middle drawer please|1", "steps": 128, "success": true, "first": {"open the middle drawer of the cabinet": 128}}
+{"id": "probe|place the bowl on the stove|1", "steps": 87, "success": true, "first": {"put the bowl on the stove": 87}}
+{"id": "probe|put the wine bottle on the rack|1", "steps": 163, "success": true, "first": {"put the wine bottle on the rack": 163}}
+{"id": "probe|place the wine bottle on the cabinet|1", "steps": 89, "success": true, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|the bowl should go on the stove|1", "steps": 120, "success": true, "first": {"put the bowl on the stove": 120}}
+{"id": "probe|set the wine bottle on top of the cabinet please|1", "steps": 89, "success": true, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|place the bowl on the cabinet|1", "steps": 83, "success": true, "first": {"put the bowl on top of the cabinet": 83}}
+{"id": "probe|set the bowl on top of the cabinet please|1", "steps": 91, "success": true, "first": {"put the bowl on top of the cabinet": 91}}
+{"id": "probe|put the bowl in the top drawer|1", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 93}}
+{"id": "probe|open the top drawer then place the bowl in it|1", "steps": 264, "success": true, "first": {"open the top drawer and put the bowl inside": 264}}
+{"id": "probe|drop the cream cheese into the bowl|1", "steps": 83, "success": true, "first": {"put the cream cheese in the bowl": 83}}
+{"id": "probe|the cream cheese goes in the bowl|1", "steps": 85, "success": true, "first": {"put the cream cheese in the bowl": 85}}
+{"id": "probe|switch on the stove|1", "steps": 65, "success": true, "first": {"turn on the stove": 65}}
+{"id": "probe|slide the plate to the front of the stove|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|move the plate in front of the stove|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 77}}
+{"id": "probe|can you turn the stove on|1", "steps": 65, "success": true, "first": {"turn on the stove": 65}}
+{"id": "probe|place the bowl on the plate|1", "steps": 73, "success": true, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|set the bowl down on the plate|1", "steps": 71, "success": true, "first": {"put the bowl on the plate": 71}}
+{"id": "probe|the wine bottle belongs on the rack|1", "steps": 300, "success": false, "first": {}}
+{"id": "probe|place the wine bottle on the rack|1", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the bowl away|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 74}}
+{"id": "probe|move the bowl|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 69}}
+{"id": "probe|put the bowl somewhere else|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|pick up the bowl and put it down|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|do something with the bowl|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 74}}
+{"id": "probe|put the wine bottle away|1", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|move the wine bottle|1", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 93}}
+{"id": "probe|put the wine bottle where it belongs|1", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|put the bottle somewhere safe|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 86, "put the cream cheese in the bowl": 233}}
+{"id": "probe|open a drawer|1", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 122}}
+{"id": "probe|open the drawer|1", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 118}}
+{"id": "probe|open the cabinet|1", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 115}}
+{"id": "probe|open one of the drawers|1", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 114}}
+{"id": "probe|put it on top of the cabinet|1", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 89}}
+{"id": "probe|put something on top of the cabinet|1", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 90}}
+{"id": "probe|place that on the cabinet|1", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 95}}
+{"id": "probe|do something with the stove|1", "steps": 300, "success": false, "first": {"turn on the stove": 68}}
+{"id": "probe|get the stove ready|1", "steps": 300, "success": false, "first": {"turn on the stove": 69}}
+{"id": "probe|clean up the table|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 81}}
+{"id": "probe|help me with the dishes|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|put it away|1", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|move that over there|1", "steps": 300, "success": false, "first": {"turn on the stove": 69, "put the bowl on the plate": 203}}
+{"id": "probe|put the bowl on the stove|4", "steps": 87, "success": true, "first": {"put the bowl on the stove": 87}}
+{"id": "probe|put the wine bottle on top of the cabinet|4", "steps": 90, "success": true, "first": {"put the wine bottle on top of the cabinet": 90}}
+{"id": "probe|open the middle drawer of the cabinet|4", "steps": 131, "success": true, "first": {"open the middle drawer of the cabinet": 131}}
+{"id": "probe|open the top drawer and put the bowl inside|4", "steps": 171, "success": true, "first": {"open the top drawer and put the bowl inside": 171}}
+{"id": "probe|put the bowl on top of the cabinet|4", "steps": 89, "success": true, "first": {"put the bowl on top of the cabinet": 89}}
+{"id": "probe|put the cream cheese in the bowl|4", "steps": 92, "success": true, "first": {"put the cream cheese in the bowl": 92}}
+{"id": "probe|push the plate to the front of the stove|4", "steps": 134, "success": true, "first": {"push the plate to the front of the stove": 134}}
+{"id": "probe|put the bowl on the plate|4", "steps": 75, "success": true, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|turn on the stove|4", "steps": 128, "success": true, "first": {"turn on the stove": 128}}
+{"id": "probe|put the wine bottle on the rack|4", "steps": 129, "success": true, "first": {"put the wine bottle on the rack": 129}}
+{"id": "probe|pull out the middle drawer|4", "steps": 134, "success": true, "first": {"open the middle drawer of the cabinet": 134}}
+{"id": "probe|place the bowl on the stove|4", "steps": 87, "success": true, "first": {"put the bowl on the stove": 87}}
+{"id": "probe|can you open the middle drawer please|4", "steps": 130, "success": true, "first": {"open the middle drawer of the cabinet": 130}}
+{"id": "probe|the bowl should go on the stove|4", "steps": 89, "success": true, "first": {"put the bowl on the stove": 89}}
+{"id": "probe|set the wine bottle on top of the cabinet please|4", "steps": 86, "success": true, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|place the wine bottle on the cabinet|4", "steps": 89, "success": true, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|put the bowl in the top drawer|4", "steps": 187, "success": true, "first": {"open the top drawer and put the bowl inside": 187}}
+{"id": "probe|set the bowl on top of the cabinet please|4", "steps": 88, "success": true, "first": {"put the bowl on top of the cabinet": 88}}
+{"id": "probe|place the bowl on the cabinet|4", "steps": 91, "success": true, "first": {"put the bowl on top of the cabinet": 91}}
+{"id": "probe|open the top drawer then place the bowl in it|4", "steps": 173, "success": true, "first": {"open the top drawer and put the bowl inside": 173}}
+{"id": "probe|drop the cream cheese into the bowl|4", "steps": 92, "success": true, "first": {"put the cream cheese in the bowl": 92}}
+{"id": "probe|the cream cheese goes in the bowl|4", "steps": 92, "success": true, "first": {"put the cream cheese in the bowl": 92}}
+{"id": "probe|move the plate in front of the stove|4", "steps": 124, "success": true, "first": {"push the plate to the front of the stove": 124}}
+{"id": "probe|slide the plate to the front of the stove|4", "steps": 134, "success": true, "first": {"push the plate to the front of the stove": 134}}
+{"id": "probe|can you turn the stove on|4", "steps": 91, "success": true, "first": {"turn on the stove": 91}}
+{"id": "probe|switch on the stove|4", "steps": 97, "success": true, "first": {"turn on the stove": 97}}
+{"id": "probe|place the bowl on the plate|4", "steps": 76, "success": true, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|set the bowl down on the plate|4", "steps": 78, "success": true, "first": {"put the bowl on the plate": 78}}
+{"id": "probe|place the wine bottle on the rack|4", "steps": 124, "success": true, "first": {"put the wine bottle on the rack": 124}}
+{"id": "probe|the wine bottle belongs on the rack|4", "steps": 163, "success": true, "first": {"put the wine bottle on the rack": 163}}
+{"id": "probe|put the bowl away|4", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 98}}
+{"id": "probe|move the bowl|4", "steps": 300, "success": false, "first": {"put the bowl on the plate": 94}}
+{"id": "probe|put the bowl somewhere else|4", "steps": 300, "success": false, "first": {"put the bowl on the plate": 95}}
+{"id": "probe|pick up the bowl and put it down|4", "steps": 300, "success": false, "first": {"put the bowl on the plate": 95}}
+{"id": "probe|do something with the bowl|4", "steps": 300, "success": false, "first": {"put the bowl on the plate": 91}}
+{"id": "probe|put the wine bottle away|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|move the wine bottle|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|put the wine bottle where it belongs|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|put the bottle somewhere safe|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 94}}
+{"id": "probe|open a drawer|4", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 130}}
+{"id": "probe|open the drawer|4", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 131}}
+{"id": "probe|open the cabinet|4", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 182}}
+{"id": "probe|open one of the drawers|4", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 126}}
+{"id": "probe|put it on top of the cabinet|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|place that on the cabinet|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|put something on top of the cabinet|4", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|do something with the stove|4", "steps": 300, "success": false, "first": {"turn on the stove": 96}}
+{"id": "probe|get the stove ready|4", "steps": 300, "success": false, "first": {"turn on the stove": 90}}
+{"id": "probe|clean up the table|4", "steps": 300, "success": false, "first": {"put the bowl on the stove": 100}}
+{"id": "probe|help me with the dishes|4", "steps": 300, "success": false, "first": {"put the bowl on the plate": 96}}
+{"id": "probe|put the bowl on the stove|6", "steps": 84, "success": true, "first": {"put the bowl on the stove": 84}}
+{"id": "probe|open the middle drawer of the cabinet|6", "steps": 112, "success": true, "first": {"open the middle drawer of the cabinet": 112}}
+{"id": "probe|put it away|4", "steps": 300, "success": false, "first": {}}
+{"id": "probe|move that over there|4", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 104}}
+{"id": "probe|put the wine bottle on top of the cabinet|6", "steps": 88, "success": true, "first": {"put the wine bottle on top of the cabinet": 88}}
+{"id": "probe|put the bowl on top of the cabinet|6", "steps": 84, "success": true, "first": {"put the bowl on top of the cabinet": 84}}
+{"id": "probe|push the plate to the front of the stove|6", "steps": 122, "success": true, "first": {"push the plate to the front of the stove": 122}}
+{"id": "probe|open the top drawer and put the bowl inside|6", "steps": 188, "success": true, "first": {"open the top drawer and put the bowl inside": 188}}
+{"id": "probe|turn on the stove|6", "steps": 70, "success": true, "first": {"turn on the stove": 70}}
+{"id": "probe|put the cream cheese in the bowl|6", "steps": 88, "success": true, "first": {"put the cream cheese in the bowl": 88}}
+{"id": "probe|put the bowl on the plate|6", "steps": 68, "success": true, "first": {"put the bowl on the plate": 68}}
+{"id": "probe|put the wine bottle on the rack|6", "steps": 109, "success": true, "first": {"put the wine bottle on the rack": 109}}
+{"id": "probe|place the bowl on the stove|6", "steps": 86, "success": true, "first": {"put the bowl on the stove": 86}}
+{"id": "probe|can you open the middle drawer please|6", "steps": 138, "success": true, "first": {"open the middle drawer of the cabinet": 138}}
+{"id": "probe|pull out the middle drawer|6", "steps": 139, "success": true, "first": {"open the middle drawer of the cabinet": 139}}
+{"id": "probe|the bowl should go on the stove|6", "steps": 86, "success": true, "first": {"put the bowl on the stove": 86}}
+{"id": "probe|set the wine bottle on top of the cabinet please|6", "steps": 87, "success": true, "first": {"put the wine bottle on top of the cabinet": 87}}
+{"id": "probe|place the wine bottle on the cabinet|6", "steps": 89, "success": true, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|put the bowl in the top drawer|6", "steps": 197, "success": true, "first": {"open the top drawer and put the bowl inside": 197}}
+{"id": "probe|place the bowl on the cabinet|6", "steps": 86, "success": true, "first": {"put the bowl on top of the cabinet": 86}}
+{"id": "probe|set the bowl on top of the cabinet please|6", "steps": 86, "success": true, "first": {"put the bowl on top of the cabinet": 86}}
+{"id": "probe|open the top drawer then place the bowl in it|6", "steps": 189, "success": true, "first": {"open the top drawer and put the bowl inside": 189}}
+{"id": "probe|drop the cream cheese into the bowl|6", "steps": 79, "success": true, "first": {"put the cream cheese in the bowl": 79}}
+{"id": "probe|slide the plate to the front of the stove|6", "steps": 136, "success": true, "first": {"push the plate to the front of the stove": 136}}
+{"id": "probe|move the plate in front of the stove|6", "steps": 132, "success": true, "first": {"push the plate to the front of the stove": 132}}
+{"id": "probe|the cream cheese goes in the bowl|6", "steps": 80, "success": true, "first": {"put the cream cheese in the bowl": 80}}
+{"id": "probe|switch on the stove|6", "steps": 80, "success": true, "first": {"turn on the stove": 80}}
+{"id": "probe|can you turn the stove on|6", "steps": 75, "success": true, "first": {"turn on the stove": 75}}
+{"id": "probe|place the bowl on the plate|6", "steps": 72, "success": true, "first": {"put the bowl on the plate": 72}}
+{"id": "probe|set the bowl down on the plate|6", "steps": 72, "success": true, "first": {"put the bowl on the plate": 72}}
+{"id": "probe|place the wine bottle on the rack|6", "steps": 112, "success": true, "first": {"put the wine bottle on the rack": 112}}
+{"id": "probe|the wine bottle belongs on the rack|6", "steps": 109, "success": true, "first": {"put the wine bottle on the rack": 109}}
+{"id": "probe|put the bowl away|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|move the bowl|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 77}}
+{"id": "probe|put the bowl somewhere else|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|pick up the bowl and put it down|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|do something with the bowl|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|put the wine bottle away|6", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 96}}
+{"id": "probe|move the wine bottle|6", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 96}}
+{"id": "probe|put the wine bottle where it belongs|6", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 91}}
+{"id": "probe|open a drawer|6", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 120}}
+{"id": "probe|put the bottle somewhere safe|6", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 158}}
+{"id": "probe|open the drawer|6", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 112}}
+{"id": "probe|open the cabinet|6", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 111}}
+{"id": "probe|open one of the drawers|6", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 113}}
+{"id": "probe|put it on top of the cabinet|6", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 141}}
+{"id": "probe|put something on top of the cabinet|6", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 84}}
+{"id": "probe|place that on the cabinet|6", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 96}}
+{"id": "probe|do something with the stove|6", "steps": 300, "success": false, "first": {"turn on the stove": 87}}
+{"id": "probe|get the stove ready|6", "steps": 300, "success": false, "first": {"turn on the stove": 86}}
+{"id": "probe|clean up the table|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|help me with the dishes|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 74}}
+{"id": "probe|put the bowl on the stove|9", "steps": 86, "success": true, "first": {"put the bowl on the stove": 86}}
+{"id": "probe|open the middle drawer of the cabinet|9", "steps": 127, "success": true, "first": {"open the middle drawer of the cabinet": 127}}
+{"id": "probe|put the wine bottle on top of the cabinet|9", "steps": 89, "success": true, "first": {"put the wine bottle on top of the cabinet": 89}}
+{"id": "probe|put it away|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|move that over there|6", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|open the top drawer and put the bowl inside|9", "steps": 174, "success": true, "first": {"open the top drawer and put the bowl inside": 174}}
+{"id": "probe|put the bowl on top of the cabinet|9", "steps": 79, "success": true, "first": {"put the bowl on top of the cabinet": 79}}
+{"id": "probe|put the cream cheese in the bowl|9", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|turn on the stove|9", "steps": 76, "success": true, "first": {"turn on the stove": 76}}
+{"id": "probe|put the bowl on the plate|9", "steps": 73, "success": true, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|push the plate to the front of the stove|9", "steps": 124, "success": true, "first": {"push the plate to the front of the stove": 124}}
+{"id": "probe|place the bowl on the stove|9", "steps": 86, "success": true, "first": {"put the bowl on the stove": 86}}
+{"id": "probe|pull out the middle drawer|9", "steps": 129, "success": true, "first": {"open the middle drawer of the cabinet": 129}}
+{"id": "probe|can you open the middle drawer please|9", "steps": 124, "success": true, "first": {"open the middle drawer of the cabinet": 124}}
+{"id": "probe|put the wine bottle on the rack|9", "steps": 179, "success": true, "first": {"put the wine bottle on the rack": 179}}
+{"id": "probe|the bowl should go on the stove|9", "steps": 91, "success": true, "first": {"put the bowl on the stove": 91}}
+{"id": "probe|place the wine bottle on the cabinet|9", "steps": 91, "success": true, "first": {"put the wine bottle on top of the cabinet": 91}}
+{"id": "probe|set the wine bottle on top of the cabinet please|9", "steps": 91, "success": true, "first": {"put the wine bottle on top of the cabinet": 91}}
+{"id": "probe|put the bowl in the top drawer|9", "steps": 172, "success": true, "first": {"open the top drawer and put the bowl inside": 172}}
+{"id": "probe|place the bowl on the cabinet|9", "steps": 84, "success": true, "first": {"put the bowl on top of the cabinet": 84}}
+{"id": "probe|set the bowl on top of the cabinet please|9", "steps": 82, "success": true, "first": {"put the bowl on top of the cabinet": 82}}
+{"id": "probe|open the top drawer then place the bowl in it|9", "steps": 170, "success": true, "first": {"open the top drawer and put the bowl inside": 170}}
+{"id": "probe|drop the cream cheese into the bowl|9", "steps": 84, "success": true, "first": {"put the cream cheese in the bowl": 84}}
+{"id": "probe|slide the plate to the front of the stove|9", "steps": 137, "success": true, "first": {"push the plate to the front of the stove": 137}}
+{"id": "probe|move the plate in front of the stove|9", "steps": 125, "success": true, "first": {"push the plate to the front of the stove": 125}}
+{"id": "probe|the cream cheese goes in the bowl|9", "steps": 85, "success": true, "first": {"put the cream cheese in the bowl": 85}}
+{"id": "probe|switch on the stove|9", "steps": 74, "success": true, "first": {"turn on the stove": 74}}
+{"id": "probe|can you turn the stove on|9", "steps": 75, "success": true, "first": {"turn on the stove": 75}}
+{"id": "probe|place the bowl on the plate|9", "steps": 75, "success": true, "first": {"put the bowl on the plate": 75}}
+{"id": "probe|set the bowl down on the plate|9", "steps": 73, "success": true, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|place the wine bottle on the rack|9", "steps": 166, "success": true, "first": {"put the wine bottle on the rack": 166}}
+{"id": "probe|the wine bottle belongs on the rack|9", "steps": 166, "success": true, "first": {"put the wine bottle on the rack": 166}}
+{"id": "probe|put the bowl away|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|move the bowl|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|put the bowl somewhere else|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|pick up the bowl and put it down|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 80}}
+{"id": "probe|do something with the bowl|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|put the wine bottle away|9", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 128}}
+{"id": "probe|move the wine bottle|9", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 96}}
+{"id": "probe|put the wine bottle where it belongs|9", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 132}}
+{"id": "probe|open a drawer|9", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 117}}
+{"id": "probe|put the bottle somewhere safe|9", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 117}}
+{"id": "probe|open the drawer|9", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 128}}
+{"id": "probe|open the cabinet|9", "steps": 300, "success": false, "first": {}}
+{"id": "probe|open one of the drawers|9", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 120}}
+{"id": "probe|put it on top of the cabinet|9", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 85}}
+{"id": "probe|put something on top of the cabinet|9", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 91}}
+{"id": "probe|place that on the cabinet|9", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 117}}
+{"id": "probe|get the stove ready|9", "steps": 300, "success": false, "first": {"turn on the stove": 77}}
+{"id": "probe|do something with the stove|9", "steps": 300, "success": false, "first": {"turn on the stove": 77}}
+{"id": "probe|clean up the table|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 87}}
+{"id": "probe|help me with the dishes|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|put the bowl on the stove|2", "steps": 81, "success": true, "first": {"put the bowl on the stove": 81}}
+{"id": "probe|open the middle drawer of the cabinet|2", "steps": 124, "success": true, "first": {"open the middle drawer of the cabinet": 124}}
+{"id": "probe|put it away|9", "steps": 300, "success": false, "first": {}}
+{"id": "probe|move that over there|9", "steps": 300, "success": false, "first": {"put the bowl on the plate": 89}}
+{"id": "probe|put the wine bottle on top of the cabinet|2", "steps": 94, "success": true, "first": {"put the wine bottle on top of the cabinet": 94}}
+{"id": "probe|put the bowl on top of the cabinet|2", "steps": 90, "success": true, "first": {"put the bowl on top of the cabinet": 90}}
+{"id": "probe|push the plate to the front of the stove|2", "steps": 132, "success": true, "first": {"push the plate to the front of the stove": 132}}
+{"id": "probe|open the top drawer and put the bowl inside|2", "steps": 189, "success": true, "first": {"open the top drawer and put the bowl inside": 189}}
+{"id": "probe|turn on the stove|2", "steps": 80, "success": true, "first": {"turn on the stove": 80}}
+{"id": "probe|put the cream cheese in the bowl|2", "steps": 89, "success": true, "first": {"put the cream cheese in the bowl": 89}}
+{"id": "probe|put the bowl on the plate|2", "steps": 73, "success": true, "first": {"put the bowl on the plate": 73}}
+{"id": "probe|pull out the middle drawer|2", "steps": 118, "success": true, "first": {"open the middle drawer of the cabinet": 118}}
+{"id": "probe|place the bowl on the stove|2", "steps": 82, "success": true, "first": {"put the bowl on the stove": 82}}
+{"id": "probe|can you open the middle drawer please|2", "steps": 116, "success": true, "first": {"open the middle drawer of the cabinet": 116}}
+{"id": "probe|the bowl should go on the stove|2", "steps": 82, "success": true, "first": {"put the bowl on the stove": 82}}
+{"id": "probe|set the wine bottle on top of the cabinet please|2", "steps": 95, "success": true, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|place the wine bottle on the cabinet|2", "steps": 101, "success": true, "first": {"put the wine bottle on top of the cabinet": 101}}
+{"id": "probe|put the wine bottle on the rack|2", "steps": 300, "success": false, "first": {}}
+{"id": "probe|set the bowl on top of the cabinet please|2", "steps": 89, "success": true, "first": {"put the bowl on top of the cabinet": 89}}
+{"id": "probe|place the bowl on the cabinet|2", "steps": 91, "success": true, "first": {"put the bowl on top of the cabinet": 91}}
+{"id": "probe|put the bowl in the top drawer|2", "steps": 183, "success": true, "first": {"open the top drawer and put the bowl inside": 183}}
+{"id": "probe|open the top drawer then place the bowl in it|2", "steps": 184, "success": true, "first": {"open the top drawer and put the bowl inside": 184}}
+{"id": "probe|slide the plate to the front of the stove|2", "steps": 140, "success": true, "first": {"push the plate to the front of the stove": 140}}
+{"id": "probe|move the plate in front of the stove|2", "steps": 138, "success": true, "first": {"push the plate to the front of the stove": 138}}
+{"id": "probe|drop the cream cheese into the bowl|2", "steps": 94, "success": true, "first": {"put the cream cheese in the bowl": 94}}
+{"id": "probe|the cream cheese goes in the bowl|2", "steps": 94, "success": true, "first": {"put the cream cheese in the bowl": 94}}
+{"id": "probe|place the bowl on the plate|2", "steps": 64, "success": true, "first": {"put the bowl on the plate": 64}}
+{"id": "probe|can you turn the stove on|2", "steps": 79, "success": true, "first": {"turn on the stove": 79}}
+{"id": "probe|switch on the stove|2", "steps": 80, "success": true, "first": {"turn on the stove": 80}}
+{"id": "probe|set the bowl down on the plate|2", "steps": 76, "success": true, "first": {"put the bowl on the plate": 76}}
+{"id": "probe|place the wine bottle on the rack|2", "steps": 126, "success": true, "first": {"put the wine bottle on the rack": 126}}
+{"id": "probe|move the bowl|2", "steps": 300, "success": false, "first": {"put the bowl on the plate": 78}}
+{"id": "probe|the wine bottle belongs on the rack|2", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the bowl away|2", "steps": 300, "success": false, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|put the bowl somewhere else|2", "steps": 300, "success": false, "first": {"put the bowl on the stove": 87}}
+{"id": "probe|pick up the bowl and put it down|2", "steps": 300, "success": false, "first": {"put the bowl on the stove": 85}}
+{"id": "probe|put the wine bottle away|2", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 133}}
+{"id": "probe|do something with the bowl|2", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|move the wine bottle|2", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 134}}
+{"id": "probe|put the wine bottle where it belongs|2", "steps": 300, "success": false, "first": {"put the wine bottle on the rack": 134}}
+{"id": "probe|open a drawer|2", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the bottle somewhere safe|2", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 107}}
+{"id": "probe|open the drawer|2", "steps": 300, "success": false, "first": {}}
+{"id": "probe|open the cabinet|2", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 130}}
+{"id": "probe|put it on top of the cabinet|2", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|open one of the drawers|2", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 181}}
+{"id": "probe|put something on top of the cabinet|2", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 93}}
+{"id": "probe|do something with the stove|2", "steps": 300, "success": false, "first": {"turn on the stove": 78}}
+{"id": "probe|get the stove ready|2", "steps": 300, "success": false, "first": {"turn on the stove": 76}}
+{"id": "probe|place that on the cabinet|2", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 118}}
+{"id": "probe|clean up the table|2", "steps": 300, "success": false, "first": {"put the cream cheese in the bowl": 104}}
+{"id": "probe|open the middle drawer of the cabinet|7", "steps": 139, "success": true, "first": {"open the middle drawer of the cabinet": 139}}
+{"id": "probe|help me with the dishes|2", "steps": 300, "success": false, "first": {"put the bowl on the stove": 114}}
+{"id": "probe|move that over there|2", "steps": 300, "success": false, "first": {"turn on the stove": 75}}
+{"id": "probe|put it away|2", "steps": 300, "success": false, "first": {"put the bowl on the plate": 85}}
+{"id": "probe|put the bowl on the stove|7", "steps": 96, "success": true, "first": {"put the bowl on the stove": 96}}
+{"id": "probe|put the wine bottle on top of the cabinet|7", "steps": 84, "success": true, "first": {"put the wine bottle on top of the cabinet": 84}}
+{"id": "probe|put the bowl on top of the cabinet|7", "steps": 94, "success": true, "first": {"put the bowl on top of the cabinet": 94}}
+{"id": "probe|push the plate to the front of the stove|7", "steps": 131, "success": true, "first": {"push the plate to the front of the stove": 131}}
+{"id": "probe|open the top drawer and put the bowl inside|7", "steps": 193, "success": true, "first": {"open the top drawer and put the bowl inside": 193}}
+{"id": "probe|put the cream cheese in the bowl|7", "steps": 82, "success": true, "first": {"put the cream cheese in the bowl": 82}}
+{"id": "probe|turn on the stove|7", "steps": 76, "success": true, "first": {"turn on the stove": 76}}
+{"id": "probe|put the bowl on the plate|7", "steps": 85, "success": true, "first": {"put the bowl on the plate": 85}}
+{"id": "probe|can you open the middle drawer please|7", "steps": 127, "success": true, "first": {"open the middle drawer of the cabinet": 127}}
+{"id": "probe|pull out the middle drawer|7", "steps": 133, "success": true, "first": {"open the middle drawer of the cabinet": 133}}
+{"id": "probe|put the wine bottle on the rack|7", "steps": 157, "success": true, "first": {"put the wine bottle on the rack": 157}}
+{"id": "probe|place the bowl on the stove|7", "steps": 96, "success": true, "first": {"put the bowl on the stove": 96}}
+{"id": "probe|the bowl should go on the stove|7", "steps": 100, "success": true, "first": {"put the bowl on the stove": 100}}
+{"id": "probe|place the wine bottle on the cabinet|7", "steps": 96, "success": true, "first": {"put the wine bottle on top of the cabinet": 96}}
+{"id": "probe|set the wine bottle on top of the cabinet please|7", "steps": 86, "success": true, "first": {"put the wine bottle on top of the cabinet": 86}}
+{"id": "probe|put the bowl in the top drawer|7", "steps": 189, "success": true, "first": {"open the top drawer and put the bowl inside": 189}}
+{"id": "probe|place the bowl on the cabinet|7", "steps": 98, "success": true, "first": {"put the bowl on top of the cabinet": 98}}
+{"id": "probe|set the bowl on top of the cabinet please|7", "steps": 95, "success": true, "first": {"put the bowl on top of the cabinet": 95}}
+{"id": "probe|drop the cream cheese into the bowl|7", "steps": 88, "success": true, "first": {"put the cream cheese in the bowl": 88}}
+{"id": "probe|slide the plate to the front of the stove|7", "steps": 126, "success": true, "first": {"push the plate to the front of the stove": 126}}
+{"id": "probe|move the plate in front of the stove|7", "steps": 126, "success": true, "first": {"push the plate to the front of the stove": 126}}
+{"id": "probe|open the top drawer then place the bowl in it|7", "steps": 300, "success": false, "first": {}}
+{"id": "probe|the cream cheese goes in the bowl|7", "steps": 84, "success": true, "first": {"put the cream cheese in the bowl": 84}}
+{"id": "probe|switch on the stove|7", "steps": 72, "success": true, "first": {"turn on the stove": 72}}
+{"id": "probe|can you turn the stove on|7", "steps": 76, "success": true, "first": {"turn on the stove": 76}}
+{"id": "probe|place the bowl on the plate|7", "steps": 82, "success": true, "first": {"put the bowl on the plate": 82}}
+{"id": "probe|set the bowl down on the plate|7", "steps": 84, "success": true, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|the wine bottle belongs on the rack|7", "steps": 130, "success": true, "first": {"put the wine bottle on the rack": 130}}
+{"id": "probe|place the wine bottle on the rack|7", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put the bowl away|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 84}}
+{"id": "probe|move the bowl|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 85}}
+{"id": "probe|put the bowl somewhere else|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 86}}
+{"id": "probe|pick up the bowl and put it down|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 87}}
+{"id": "probe|do something with the bowl|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 82}}
+{"id": "probe|put the wine bottle away|7", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 95}}
+{"id": "probe|move the wine bottle|7", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 92}}
+{"id": "probe|put the wine bottle where it belongs|7", "steps": 300, "success": false, "first": {"put the wine bottle on top of the cabinet": 91}}
+{"id": "probe|put the bottle somewhere safe|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 138}}
+{"id": "probe|open a drawer|7", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 203}}
+{"id": "probe|open the drawer|7", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 191}}
+{"id": "probe|open one of the drawers|7", "steps": 300, "success": false, "first": {"open the top drawer and put the bowl inside": 171}}
+{"id": "probe|open the cabinet|7", "steps": 300, "success": false, "first": {"open the middle drawer of the cabinet": 125}}
+{"id": "probe|put it on top of the cabinet|7", "steps": 300, "success": false, "first": {}}
+{"id": "probe|put something on top of the cabinet|7", "steps": 300, "success": false, "first": {"put the bowl on top of the cabinet": 107}}
+{"id": "probe|place that on the cabinet|7", "steps": 300, "success": false, "first": {}}
+{"id": "probe|get the stove ready|7", "steps": 300, "success": false, "first": {"turn on the stove": 71}}
+{"id": "probe|do something with the stove|7", "steps": 300, "success": false, "first": {"turn on the stove": 71}}
+{"id": "probe|clean up the table|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 79}}
+{"id": "probe|move that over there|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 119}}
+{"id": "probe|put it away|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 116}}
+{"id": "probe|help me with the dishes|7", "steps": 300, "success": false, "first": {"put the bowl on the plate": 78}}

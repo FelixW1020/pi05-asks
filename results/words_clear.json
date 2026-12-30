@@ -1,0 +1,1082 @@
+{
+"the second drawer down needs to be open": {
+"minilm_top": "open the middle drawer of the cabinet",
+"minilm_far": -0.637056827545166,
+"minilm_gap": -0.17611953616142273,
+"bge_top": "open the middle drawer of the cabinet",
+"bge_far": -0.8141558766365051,
+"bge_gap": -0.08744668960571289,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 3.03759804864967e-07,
+"llm_entropy": 0.05951010435819626,
+"llm_top": [
+"open the middle drawer of the cabinet",
+"open the top drawer and put the bowl inside",
+"put the bowl on the stove"
+]
+},
+"slide the drawer in the middle out": {
+"minilm_top": "open the middle drawer of the cabinet",
+"minilm_far": -0.7578343152999878,
+"minilm_gap": -0.18343818187713623,
+"bge_top": "open the middle drawer of the cabinet",
+"bge_far": -0.8647332787513733,
+"bge_gap": -0.10134625434875488,
+"llm_yes": [
+0.9984999895095825,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9985449314117432,
+"llm_entropy": 4.422313182317339e-09,
+"llm_top": [
+"open the middle drawer of the cabinet",
+"open the top drawer and put the bowl inside",
+"put the bowl on the plate"
+]
+},
+"I need what is in the middle drawer so open it": {
+"minilm_top": "open the middle drawer of the cabinet",
+"minilm_far": -0.673288106918335,
+"minilm_gap": -0.2073441445827484,
+"bge_top": "open the middle drawer of the cabinet",
+"bge_far": -0.8834590315818787,
+"bge_gap": -0.15772932767868042,
+"llm_yes": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999980926513672,
+"llm_entropy": 8.939952778064253e-09,
+"llm_top": [
+"open the middle drawer of the cabinet",
+"put the cream cheese in the bowl",
+"put the wine bottle on the rack"
+]
+},
+"get the centre drawer open for me": {
+"minilm_top": "open the middle drawer of the cabinet",
+"minilm_far": -0.7138671875,
+"minilm_gap": -0.21152859926223755,
+"bge_top": "open the middle drawer of the cabinet",
+"bge_far": -0.8738493323326111,
+"bge_gap": -0.14882397651672363,
+"llm_yes": [
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 6.101801286462205e-09,
+"llm_top": [
+"open the middle drawer of the cabinet",
+"open the top drawer and put the bowl inside",
+"put the bowl on the plate"
+]
+},
+"set the dish on the burner": {
+"minilm_top": "push the plate to the front of the stove",
+"minilm_far": -0.6176657676696777,
+"minilm_gap": -0.0016895532608032227,
+"bge_top": "put the bowl on the stove",
+"bge_far": -0.79734867811203,
+"bge_gap": -0.007377326488494873,
+"llm_yes": [
+0.0,
+0.9998999834060669,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.003000000026077032,
+0.0
+],
+"llm_count": 1.0029135942459106,
+"llm_entropy": 0.02065098285675049,
+"llm_top": [
+"put the bowl on the stove",
+"put the bowl on the plate",
+"push the plate to the front of the stove"
+]
+},
+"the black bowl needs to sit on the cooker": {
+"minilm_top": "put the bowl on the stove",
+"minilm_far": -0.6661452054977417,
+"minilm_gap": -0.058711230754852295,
+"bge_top": "put the bowl on the stove",
+"bge_far": -0.777470052242279,
+"bge_gap": -0.05468332767486572,
+"llm_yes": [
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0031999999191612005,
+0.0
+],
+"llm_count": 1.0032007694244385,
+"llm_entropy": 0.0216874647885561,
+"llm_top": [
+"put the bowl on the stove",
+"put the bowl on the plate",
+"turn on the stove"
+]
+},
+"I want to heat up the bowl so put it on the stove": {
+"minilm_top": "put the bowl on the stove",
+"minilm_far": -0.8569585680961609,
+"minilm_gap": -0.3149643540382385,
+"bge_top": "put the bowl on the stove",
+"bge_far": -0.8995145559310913,
+"bge_gap": -0.126356840133667,
+"llm_yes": [
+0.0,
+0.9099000096321106,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.00019999999494757503,
+0.0,
+0.0
+],
+"llm_count": 0.9100782871246338,
+"llm_entropy": 0.0018028580816462636,
+"llm_top": [
+"put the bowl on the stove",
+"turn on the stove",
+"put the cream cheese in the bowl"
+]
+},
+"stove is where the bowl goes": {
+"minilm_top": "put the bowl on the stove",
+"minilm_far": -0.8611779808998108,
+"minilm_gap": -0.2507195472717285,
+"bge_top": "put the bowl on the stove",
+"bge_far": -0.8767975568771362,
+"bge_gap": -0.11477029323577881,
+"llm_yes": [
+0.0,
+0.9945999979972839,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.000699999975040555,
+0.0
+],
+"llm_count": 0.9953250885009766,
+"llm_entropy": 0.005885894875973463,
+"llm_top": [
+"put the bowl on the stove",
+"put the bowl on the plate",
+"turn on the stove"
+]
+},
+"stand the bottle of wine up on the cabinet": {
+"minilm_top": "put the wine bottle on top of the cabinet",
+"minilm_far": -0.8820716142654419,
+"minilm_gap": -0.20467448234558105,
+"bge_top": "put the wine bottle on top of the cabinet",
+"bge_far": -0.9197894334793091,
+"bge_gap": -0.07214975357055664,
+"llm_yes": [
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.00019999999494757503
+],
+"llm_count": 1.0001682043075562,
+"llm_entropy": 0.0016566608101129532,
+"llm_top": [
+"put the wine bottle on top of the cabinet",
+"put the wine bottle on the rack",
+"put the bowl on top of the cabinet"
+]
+},
+"wine goes up on the cabinet": {
+"minilm_top": "put the wine bottle on top of the cabinet",
+"minilm_far": -0.790277361869812,
+"minilm_gap": -0.22461891174316406,
+"bge_top": "put the wine bottle on top of the cabinet",
+"bge_far": -0.8642140626907349,
+"bge_gap": -0.08912891149520874,
+"llm_yes": [
+0.0,
+0.0,
+1.0,
+0.0,
+0.02160000056028366,
+0.0,
+0.0,
+0.0,
+0.0,
+0.07370000332593918
+],
+"llm_count": 1.0953083038330078,
+"llm_entropy": 0.3421703279018402,
+"llm_top": [
+"put the wine bottle on top of the cabinet",
+"put the wine bottle on the rack",
+"put the bowl on top of the cabinet"
+]
+},
+"the bottle should be on top of the drawers": {
+"minilm_top": "put the wine bottle on top of the cabinet",
+"minilm_far": -0.7077922821044922,
+"minilm_gap": -0.13179337978363037,
+"bge_top": "put the wine bottle on top of the cabinet",
+"bge_far": -0.8254069685935974,
+"bge_gap": -0.06653565168380737,
+"llm_yes": [
+0.0,
+0.0,
+0.125900000333786,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0003000000142492354
+],
+"llm_count": 0.1262493133544922,
+"llm_entropy": 0.01806807331740856,
+"llm_top": [
+"put the wine bottle on top of the cabinet",
+"put the wine bottle on the rack",
+"open the middle drawer of the cabinet"
+]
+},
+"get the wine off the table and onto the cabinet": {
+"minilm_top": "put the wine bottle on top of the cabinet",
+"minilm_far": -0.8517054319381714,
+"minilm_gap": -0.15201586484909058,
+"bge_top": "put the wine bottle on top of the cabinet",
+"bge_far": -0.8657943606376648,
+"bge_gap": -0.0446850061416626,
+"llm_yes": [
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.15199999511241913
+],
+"llm_count": 1.1520158052444458,
+"llm_entropy": 0.39011597633361816,
+"llm_top": [
+"put the wine bottle on top of the cabinet",
+"put the wine bottle on the rack",
+"put the bowl on top of the cabinet"
+]
+},
+"the bowl lives in the top drawer so put it in there": {
+"minilm_top": "open the top drawer and put the bowl inside",
+"minilm_far": -0.8815742135047913,
+"minilm_gap": -0.1177327036857605,
+"bge_top": "open the top drawer and put the bowl inside",
+"bge_far": -0.8704625964164734,
+"bge_gap": -0.034584760665893555,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999752640724182,
+"llm_entropy": 4.9584859880269505e-06,
+"llm_top": [
+"open the top drawer and put the bowl inside",
+"open the middle drawer of the cabinet",
+"put the bowl on top of the cabinet"
+]
+},
+"stash the bowl in the upper drawer": {
+"minilm_top": "open the top drawer and put the bowl inside",
+"minilm_far": -0.8235518932342529,
+"minilm_gap": -0.0835767388343811,
+"bge_top": "open the top drawer and put the bowl inside",
+"bge_far": -0.8880992531776428,
+"bge_gap": -0.07174450159072876,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.9998999834060669,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999493360519409,
+"llm_entropy": 1.0286739637876963e-07,
+"llm_top": [
+"open the top drawer and put the bowl inside",
+"put the bowl on the plate",
+"put the bowl on top of the cabinet"
+]
+},
+"pull the top drawer open and drop the bowl in": {
+"minilm_top": "open the top drawer and put the bowl inside",
+"minilm_far": -0.9133803844451904,
+"minilm_gap": -0.17650216817855835,
+"bge_top": "open the top drawer and put the bowl inside",
+"bge_far": -0.941445529460907,
+"bge_gap": -0.121226966381073,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0007999999797903001,
+0.0
+],
+"llm_count": 1.0007859468460083,
+"llm_entropy": 0.006445193197578192,
+"llm_top": [
+"open the top drawer and put the bowl inside",
+"put the bowl on the plate",
+"put the bowl on the stove"
+]
+},
+"hide the bowl in the highest drawer": {
+"minilm_top": "open the top drawer and put the bowl inside",
+"minilm_far": -0.7114039063453674,
+"minilm_gap": -0.05800551176071167,
+"bge_top": "open the top drawer and put the bowl inside",
+"bge_far": -0.8070634603500366,
+"bge_gap": -0.02906632423400879,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.02759999968111515,
+0.000699999975040555,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.02829495444893837,
+"llm_entropy": 0.11720418930053711,
+"llm_top": [
+"open the top drawer and put the bowl inside",
+"put the bowl on top of the cabinet",
+"open the middle drawer of the cabinet"
+]
+},
+"the bowl goes up on the cabinet": {
+"minilm_top": "put the bowl on top of the cabinet",
+"minilm_far": -0.8325665593147278,
+"minilm_gap": -0.16175496578216553,
+"bge_top": "put the bowl on top of the cabinet",
+"bge_far": -0.874240517616272,
+"bge_gap": -0.10028564929962158,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999986886978149,
+"llm_entropy": 2.3585693398331387e-08,
+"llm_top": [
+"put the bowl on top of the cabinet",
+"put the bowl on the plate",
+"open the top drawer and put the bowl inside"
+]
+},
+"stand the bowl on the top of the cabinet": {
+"minilm_top": "put the bowl on top of the cabinet",
+"minilm_far": -0.901546835899353,
+"minilm_gap": -0.20835238695144653,
+"bge_top": "put the bowl on top of the cabinet",
+"bge_far": -0.9139527678489685,
+"bge_gap": -0.1072964072227478,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999998807907104,
+"llm_entropy": 4.4712250568679224e-10,
+"llm_top": [
+"put the bowl on top of the cabinet",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"get the bowl off the table and onto the cabinet": {
+"minilm_top": "put the bowl on top of the cabinet",
+"minilm_far": -0.8834012746810913,
+"minilm_gap": -0.11453604698181152,
+"bge_top": "put the bowl on top of the cabinet",
+"bge_far": -0.8447816371917725,
+"bge_gap": -0.04744255542755127,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.9995999932289124,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.999595582485199,
+"llm_entropy": 6.18255580064897e-09,
+"llm_top": [
+"put the bowl on top of the cabinet",
+"put the bowl on the plate",
+"put the bowl on the stove"
+]
+},
+"leave the black bowl on top of the drawers": {
+"minilm_top": "open the top drawer and put the bowl inside",
+"minilm_far": -0.7604475617408752,
+"minilm_gap": -0.07381397485733032,
+"bge_top": "put the bowl on top of the cabinet",
+"bge_far": -0.8131455779075623,
+"bge_gap": -0.009352922439575195,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.5302547353712725e-06,
+"llm_entropy": 0.00576486112549901,
+"llm_top": [
+"put the bowl on top of the cabinet",
+"open the middle drawer of the cabinet",
+"put the bowl on the plate"
+]
+},
+"shove the plate over so it sits in front of the stove": {
+"minilm_top": "push the plate to the front of the stove",
+"minilm_far": -0.9036882519721985,
+"minilm_gap": -0.27228933572769165,
+"bge_top": "push the plate to the front of the stove",
+"bge_far": -0.9144033789634705,
+"bge_gap": -0.11206263303756714,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 1.3414617683338292e-07,
+"llm_top": [
+"push the plate to the front of the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"the plate should be right before the stove": {
+"minilm_top": "push the plate to the front of the stove",
+"minilm_far": -0.7644078135490417,
+"minilm_gap": -0.189547598361969,
+"bge_top": "push the plate to the front of the stove",
+"bge_far": -0.8373308181762695,
+"bge_gap": -0.06385350227355957,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0000230073928833,
+"llm_entropy": 0.00028695425135083497,
+"llm_top": [
+"push the plate to the front of the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"nudge the plate up to the front of the stove": {
+"minilm_top": "push the plate to the front of the stove",
+"minilm_far": -0.9097747206687927,
+"minilm_gap": -0.27698415517807007,
+"bge_top": "push the plate to the front of the stove",
+"bge_far": -0.9329366683959961,
+"bge_gap": -0.1379069685935974,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 8.921427934183157e-07,
+"llm_top": [
+"push the plate to the front of the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"scoot the plate along the table to the front edge of the stove": {
+"minilm_top": "push the plate to the front of the stove",
+"minilm_far": -0.8159574270248413,
+"minilm_gap": -0.25976330041885376,
+"bge_top": "push the plate to the front of the stove",
+"bge_far": -0.8879534602165222,
+"bge_gap": -0.13296937942504883,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999998807907104,
+"llm_entropy": 4.6062297087701154e-07,
+"llm_top": [
+"push the plate to the front of the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"the bowl needs cream cheese in it": {
+"minilm_top": "put the cream cheese in the bowl",
+"minilm_far": -0.8572182655334473,
+"minilm_gap": -0.30047881603240967,
+"bge_top": "put the cream cheese in the bowl",
+"bge_far": -0.9158502221107483,
+"bge_gap": -0.15440571308135986,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999984502792358,
+"llm_entropy": 1.4422532331082039e-05,
+"llm_top": [
+"put the cream cheese in the bowl",
+"put the bowl on the plate",
+"put the bowl on the stove"
+]
+},
+"pop the cheese into the bowl": {
+"minilm_top": "put the cream cheese in the bowl",
+"minilm_far": -0.8147720098495483,
+"minilm_gap": -0.15274405479431152,
+"bge_top": "put the cream cheese in the bowl",
+"bge_far": -0.9300802946090698,
+"bge_gap": -0.13208085298538208,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 1.301873737702408e-07,
+"llm_top": [
+"put the cream cheese in the bowl",
+"open the top drawer and put the bowl inside",
+"put the bowl on the plate"
+]
+},
+"add the cream cheese to the bowl": {
+"minilm_top": "put the cream cheese in the bowl",
+"minilm_far": -0.9633748531341553,
+"minilm_gap": -0.36785584688186646,
+"bge_top": "put the cream cheese in the bowl",
+"bge_far": -0.9720078706741333,
+"bge_gap": -0.1528642177581787,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 1.0405408978897412e-08,
+"llm_top": [
+"put the cream cheese in the bowl",
+"put the bowl on the plate",
+"open the top drawer and put the bowl inside"
+]
+},
+"I want the packet of cheese sitting in the bowl": {
+"minilm_top": "put the cream cheese in the bowl",
+"minilm_far": -0.6992789506912231,
+"minilm_gap": -0.2019507884979248,
+"bge_top": "put the cream cheese in the bowl",
+"bge_far": -0.826205849647522,
+"bge_gap": -0.08330565690994263,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0010999999940395355,
+0.0
+],
+"llm_count": 1.0010490417480469,
+"llm_entropy": 0.008346294984221458,
+"llm_top": [
+"put the cream cheese in the bowl",
+"put the bowl on the plate",
+"put the bowl on the stove"
+]
+},
+"get the burner going": {
+"minilm_top": "turn on the stove",
+"minilm_far": -0.578642725944519,
+"minilm_gap": -0.08271580934524536,
+"bge_top": "turn on the stove",
+"bge_far": -0.7594983577728271,
+"bge_gap": -0.07337158918380737,
+"llm_yes": [
+0.0,
+0.014499999582767487,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+],
+"llm_count": 1.0145032405853271,
+"llm_entropy": 0.07492054253816605,
+"llm_top": [
+"turn on the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"light the stove": {
+"minilm_top": "turn on the stove",
+"minilm_far": -0.8491895794868469,
+"minilm_gap": -0.2150278091430664,
+"bge_top": "turn on the stove",
+"bge_far": -0.8865374326705933,
+"bge_gap": -0.10441148281097412,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+],
+"llm_count": 0.9999641180038452,
+"llm_entropy": 0.00014414721226785332,
+"llm_top": [
+"turn on the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"I want to cook so start the stove": {
+"minilm_top": "turn on the stove",
+"minilm_far": -0.7422272562980652,
+"minilm_gap": -0.13689005374908447,
+"bge_top": "turn on the stove",
+"bge_far": -0.8682205677032471,
+"bge_gap": -0.08300900459289551,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+],
+"llm_count": 1.000017523765564,
+"llm_entropy": 0.00021525038755498827,
+"llm_top": [
+"turn on the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"flip the knob so the stove is on": {
+"minilm_top": "turn on the stove",
+"minilm_far": -0.8296740055084229,
+"minilm_gap": -0.11213600635528564,
+"bge_top": "turn on the stove",
+"bge_far": -0.8934709429740906,
+"bge_gap": -0.09548252820968628,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0,
+0.0
+],
+"llm_count": 1.0,
+"llm_entropy": 1.2996164855394454e-07,
+"llm_top": [
+"turn on the stove",
+"put the bowl on the stove",
+"put the bowl on the plate"
+]
+},
+"rest the bowl on top of the plate": {
+"minilm_top": "put the bowl on the plate",
+"minilm_far": -0.8831822276115417,
+"minilm_gap": -0.23969560861587524,
+"bge_top": "put the bowl on the plate",
+"bge_far": -0.8755744695663452,
+"bge_gap": -0.05505383014678955,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0
+],
+"llm_count": 0.9999984502792358,
+"llm_entropy": 1.4168111128753935e-09,
+"llm_top": [
+"put the bowl on the plate",
+"put the bowl on the stove",
+"put the bowl on top of the cabinet"
+]
+},
+"the plate should have the bowl on it": {
+"minilm_top": "put the bowl on the plate",
+"minilm_far": -0.8904036283493042,
+"minilm_gap": -0.2741160988807678,
+"bge_top": "put the bowl on the plate",
+"bge_far": -0.9117344617843628,
+"bge_gap": -0.14792931079864502,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0
+],
+"llm_count": 0.9999999403953552,
+"llm_entropy": 3.152976432829746e-06,
+"llm_top": [
+"put the bowl on the plate",
+"push the plate to the front of the stove",
+"put the bowl on the stove"
+]
+},
+"stack the bowl onto the plate": {
+"minilm_top": "put the bowl on the plate",
+"minilm_far": -0.8765626549720764,
+"minilm_gap": -0.22835522890090942,
+"bge_top": "put the bowl on the plate",
+"bge_far": -0.9158663153648376,
+"bge_gap": -0.1015692949295044,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0
+],
+"llm_count": 0.9999948740005493,
+"llm_entropy": 1.4933620562374017e-08,
+"llm_top": [
+"put the bowl on the plate",
+"put the bowl on the stove",
+"put the bowl on top of the cabinet"
+]
+},
+"bowl goes on the plate": {
+"minilm_top": "put the bowl on the plate",
+"minilm_far": -0.883694589138031,
+"minilm_gap": -0.28413277864456177,
+"bge_top": "put the bowl on the plate",
+"bge_far": -0.9090152382850647,
+"bge_gap": -0.1538490653038025,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0,
+0.0
+],
+"llm_count": 0.9999997615814209,
+"llm_entropy": 1.2728150089458268e-08,
+"llm_top": [
+"put the bowl on the plate",
+"put the cream cheese in the bowl",
+"push the plate to the front of the stove"
+]
+},
+"slot the wine into the rack": {
+"minilm_top": "put the wine bottle on the rack",
+"minilm_far": -0.9133684039115906,
+"minilm_gap": -0.24200063943862915,
+"bge_top": "put the wine bottle on the rack",
+"bge_far": -0.9230965971946716,
+"bge_gap": -0.12360626459121704,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"llm_count": 1.0000009536743164,
+"llm_entropy": 1.441264248569496e-05,
+"llm_top": [
+"put the wine bottle on the rack",
+"put the wine bottle on top of the cabinet",
+"put the bowl on the plate"
+]
+},
+"the rack is where the bottle goes": {
+"minilm_top": "put the wine bottle on the rack",
+"minilm_far": -0.744590699672699,
+"minilm_gap": -0.22868889570236206,
+"bge_top": "put the wine bottle on the rack",
+"bge_far": -0.8570740818977356,
+"bge_gap": -0.1335277557373047,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"llm_count": 0.9999995231628418,
+"llm_entropy": 3.8621502085334214e-07,
+"llm_top": [
+"put the wine bottle on the rack",
+"put the wine bottle on top of the cabinet",
+"put the bowl on top of the cabinet"
+]
+},
+"store the wine bottle in the wine rack": {
+"minilm_top": "put the wine bottle on the rack",
+"minilm_far": -0.882794201374054,
+"minilm_gap": -0.17318367958068848,
+"bge_top": "put the wine bottle on the rack",
+"bge_far": -0.9204683899879456,
+"bge_gap": -0.09619295597076416,
+"llm_yes": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"llm_count": 1.0,
+"llm_entropy": 1.1307806602189885e-07,
+"llm_top": [
+"put the wine bottle on the rack",
+"put the wine bottle on top of the cabinet",
+"open the middle drawer of the cabinet"
+]
+},
+"rack the wine": {
+"minilm_top": "put the wine bottle on the rack",
+"minilm_far": -0.8392416834831238,
+"minilm_gap": -0.2663590908050537,
+"bge_top": "put the wine bottle on the rack",
+"bge_far": -0.8933935761451721,
+"bge_gap": -0.13852471113204956,
+"llm_yes": [
+0.0,
+0.0,
+0.0003000000142492354,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+1.0
+],
+"llm_count": 1.0002695322036743,
+"llm_entropy": 0.0024837965611368418,
+"llm_top": [
+"put the wine bottle on the rack",
+"put the wine bottle on top of the cabinet",
+"put the bowl on the plate"
+]
+}
+}

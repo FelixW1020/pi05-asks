@@ -66,3 +66,9 @@ mostly measuring unusual wording: with the demo's cut of 0.905 the arm would ask
   text signal +0.28 [+0.15, +0.42]. The robot's plan alone does not pass: gap 0.76, nearest 0.72, votes 0.67.
 - *The cure is simpler than the alarm:* the chat model picks the right trained instruction for 40 of 40, and that instruction from the same starts works 98 % of the time instead of 74. Both need the list of known tasks.
 - For telling vague from clear, the robot's "nearest" falls from 0.91 to 0.65 on this harder set, as bge's distance does (0.99 to 0.72). The chat model's entropy holds best (0.98 to 0.90).
+
+**late, done 12:41 (279 episodes).** Answer after 1.5 s: straight on 60 %, back to the start first 88 %, difference +27 [17, 37] over sentences.
+
+**backoff, done 14:11 (1,440 episodes, no errors).** *Confirmed by the rule above.* Straight / open / lift / back to start: step 25 36 / 31 / 48 / 86 %, step 60 26 / 32 / 40 / 69 %. Back to start minus straight on: +51 [41, 61]
+and +43 [34, 53]. Opening the hand alone: -5 [-11, +1] and +6 [-2, +13], so nothing. Rising helps some, the return does most. It fails most after "wine bottle on the rack" (28 to 31 %) and "open the middle
+drawer" (17 to 39 %); why was not looked into. Two kinds of GPU shared this run; the few episodes played on both ended differently in 3 of 20 cases (answer run 2 of 17, this run 1 of 3).
