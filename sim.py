@@ -5,9 +5,9 @@
 One line per episode in, one line out, written as soon as it ends; episodes already in RESULTS are skipped, so a stopped run
 can be started again. A job: id, bddl (path), init (path), init_id, prompt or vectors ("file.npz:key"), goals {name: [predicates]},
 stop_on (goal name that ends the episode), and optionally max_steps, k (action samples per look), seed, video (path),
-switch {step, prompt or vectors, stop_on, retreat (steps to back off first), max_steps (steps allowed after it)},
+switch {step, prompt or vectors, stop_on, retreat (steps to back off first), how (home, lift or open), max_steps (steps allowed after it)},
 probe {until, menu, out}: at every look up to step `until`, also save the draws for each instruction in `menu` (file.npz)."""
-import json, math, multiprocessing as mp, os, sys, time, traceback
+import json, math, multiprocessing as mp, os, queue, sys, time, traceback
 import numpy as np
 
 os.environ.setdefault("MUJOCO_GL", "egl"); os.environ.setdefault("PYOPENGL_PLATFORM", "egl")
@@ -49,7 +49,8 @@ def episode(env, client, j):
             at_switch = {"goals": sorted(first), "eef": o["robot0_eef_pos"].round(3).tolist(), "gripper": o["robot0_gripper_qpos"].round(4).tolist()}
         if j.get("video"): frames.append(look(o)["observation/image"])
         if back > 0:   # open the hand, lift, go back to where the arm started
-            here = o["robot0_eef_pos"]; aim = home if back < sw["retreat"] - 12 else np.array([here[0], here[1], home[2]])
+            here = o["robot0_eef_pos"]; up = np.array([here[0], here[1], home[2]]); how = sw.get("how", "home")   # open: only the hand opens; lift: and it rises to starting height; home: and it returns
+            aim = here if how == "open" else home if how == "home" and back < sw["retreat"] - 12 else up
             a = np.r_[np.clip((aim - here) * 15, -1, 1), 0, 0, 0, -1.0]; back -= 1
         else:
             if not plan:
@@ -119,12 +120,15 @@ def main():
     print(f"{len(todo)} to run, {len(done)} done before", flush=True); alive, c, ok, t0 = n, 0, 0, time.time()
     with open(out_file, "a") as f:
         while alive:
-            r = results.get()
+            try: r = results.get(timeout=30)
+            except queue.Empty:   # a simulator that crashed outright never reports; stop when none is left
+                if not any(p.is_alive() for p in ps): break
+                continue
             if r is None: alive -= 1; continue
             f.write(json.dumps(r) + "\n"); f.flush(); c += 1; ok += bool(r.get("success"))
             if "error" in r: print(r["id"], r["error"][-300:], flush=True)
             if c % 20 == 0: print(f"{c}/{len(todo)}  success {ok/c:.2f}  {(time.time()-t0)/c:.1f} s each", flush=True)
-    print("finished", flush=True); os._exit(0)   # skip EGL's clean-up, which can crash at exit
+    print(f"finished, {len(todo) - c} missing", flush=True); os._exit(0 if c == len(todo) else 1)   # skip EGL's clean-up, which can crash at exit
 
 
 if __name__ == "__main__": main()

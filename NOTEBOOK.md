@@ -29,3 +29,30 @@ Signals to compare, all available before asking:
 ## Known limits
 - 22 vague sentences are few; intervals are over sentences.
 - The answer is always perfect and instant. A real person takes a second or two, about 20 to 40 steps.
+
+## Log
+**Probe run done (520 episodes, 30 Dec 06:07).** Exact sentences 98 of 100, rewordings 184 of 200. Given a vague sentence the robot nearly always does *something* it was trained on, with firm habits:
+"move the bowl" goes on the plate 10 of 10, "do something with the stove" turns it on 10 of 10.
+
+**The robot signal fails its own test.** Before the arm moves, distance from the planned motion to the nearest trained task's motion ("nearest") tells vague from reworded with AUROC 0.91
+[0.81, 0.97]. Against the words-only signal named in the design (pi0.5's own word vectors, 0.81) the lead of 0.10 is not certain [-0.07, +0.27]. That opponent was weak, so stronger ones were added
+*after* seeing the robot's numbers: MiniLM 0.93, bge-base 0.99 [0.96, 1.00], entropy of a chat model's yes/no answers (Qwen2.5-7B) 0.98. bge beats the robot signal by 0.08 [0.01, 0.18].
+So for noticing a vague sentence, read the sentence; the robot adds nothing. Spread of the draws, the published kind of alarm, is the worst signal here (0.65).
+Why the robot signal misses: where it has a habit, its plan looks exactly like a trained task (every bowl sentence scores as low as a clear one). It is confident and wrong.
+The chat model's shortlist is better too: the task meant is among its first two 74 % of the time (most possible 74 %), the robot's 49 %.
+
+**Mid-task corrections (960 episodes, run for `pi05-voice`).** Told task A, then task B at step s; success on B over 30 task pairs. Straight on: 92 % at step 10, 32 at 25, 27 at 50, 14 at 75.
+If the arm first opens its hand, lifts and goes back to its start position (45 steps, 2.25 s): 91, 82, 70, 52. This was planned as a side question, so it gets its own confirmation below.
+Published numbers in the same scenes with the same model: DeRail (2611.28803) 34 % at step 25, 44 with its method; Causeway (2609.30913) 30 % at step 30, 61 with its method. Their protocols
+differ from mine in details. Backing off to the start is not tested in either, nor in Talk2Switch (2612.37610) or Heed (2611.41246) (read 30 Dec, two of them partly through summaries).
+
+## Second round, written 30 Dec 11:50, before any of it ran
+The first round moved the question from "can the robot tell?" (no, the text can) to "what should it do?". Three runs, lists in `more.py`:
+
+1. **backoff** (1,440 episodes): all 90 ordered task pairs, start positions 10 and 11 (never used for corrections), corrected at step 25 and 60. Four ways: straight on; hand opens in place;
+   hand opens and rises to starting height; the same and back to the start. All get 45 steps for this and 300 more; straight on gets 345. *Confirmed* if back-to-start beats straight on
+   by at least 20 points with the 95 % interval over task pairs above zero, at both steps. The two in between show which part matters.
+2. **clear** (400 episodes): 40 new sentences, harder than the first 20, each with one clear meaning. Text cannot show that a clear sentence will go wrong, the robot's plan might. Signals at step 0 against
+   failure: nearest, gap, votes, and *two opinions* (the plan looks like another trained task than the one a chat model reads in the sentence). *Counts* if AUROC is at least 0.8 and the interval of its lead
+   over the best text signal, over sentences, is above zero. Also: what if every sentence is first rewritten into the trained instruction the chat model picks?
+3. **late** (279 episodes): vague sentence, answer at step 30, back to the start first. Compared with the same episodes without backing off.
