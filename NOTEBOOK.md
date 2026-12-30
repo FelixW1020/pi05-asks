@@ -98,3 +98,20 @@ uses the plans under the old and new words as the rule for when to stop. That is
 
 **Building it, 30 Dec 16:10.** The first undo chased its path at double speed and then waited for the arm: 55 to 62 steps, slower than going straight home (45). Now it steers for a point 6 cm ahead on the path: 30 to 49. Seen on video: the
 bowl is carried back, set down where it was, and the new task works from there. On the four trial episodes one ended differently from run to run, so single episodes say little.
+
+**Pilot, done 30 Dec 16:46 (450 episodes, no errors).** 45 pairs, start 10. Straight on and back-to-start are from the second round, same pairs and start.
+
+| new order at | straight on | back to start | undo 0 % | 25 % | 50 % | 75 % | 100 % |
+|---|---|---|---|---|---|---|---|
+| step 25 | 36 | 84 | 38 | 56 | 78 | 93 | **100** |
+| step 60 | 31 | 73 | 33 | 29 | 33 | 51 | **100** |
+
+*The rule for stopping early does not pay.* Its signal does predict success (AUROC 0.75, over the 0.65 set beforehand), but no threshold comes near the full undo: at the strictest one tried 89 and 91 %, for 3 steps saved. Going part of the way
+back is worse than expected, most of all after 3 s: the last quarter of the way takes success from 51 to 100 %.
+
+**Change of plan, written 16:50 before the confirmation starts.**
+- The early stop is dropped although its signal passed, because the pilot shows nothing to gain. **Full undo is now what is being tested.**
+- My back-to-start only brings the hand's position back, not its angle, and drops what it holds. The undo restores both. To be fair, a stronger back-to-start is added in the free place: position *and* angle ("homepose"), still dropping the object.
+- 720 episodes: the 45 unused pairs, starts 12 and 13, straight / home / homepose / undo. *Counts as better than going back* if, at both steps, undo (a) beats straight on by at least 20 points, interval above zero; (b) is not worse than
+  homepose by more than 10 points at the lower end of the interval; (c) is done sooner than homepose where both succeed, interval below zero. "More successful" is only said where the interval against homepose is above zero.
+- Extra, only to look: new order at step 100, when the first task is often finished or nearly so (135 episodes, start 12, straight / homepose / undo).

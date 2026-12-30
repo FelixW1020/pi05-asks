@@ -36,16 +36,18 @@ def pilot():
 
 
 def confirm():
-    for s in ("25", "60"):
-        P = defaultdict(lambda: defaultdict(list)); W = ("straight", "home", "undo", "rule")
+    for s in sorted({k[2] for k in R}, key=int):
+        P = defaultdict(lambda: defaultdict(list)); W = [w for w in ("straight", "home", "homepose", "undo") if any(k[3] == w and k[2] == s for k in R)]; n = 1 if s == "100" else 2
         for (a, b, st, w, i), r in R.items():
             if st == s: P[a, b][w].append(r)
-        P = {k: v for k, v in P.items() if all(len(v[w]) == 2 for w in W)}; M = {w: np.array([100 * np.mean([r["success"] for r in p[w]]) for p in P.values()]) for w in W}; print(f"\nnew order at step {s}, {len(P)} complete pairs")
-        for w in W: back = [r["undo"]["steps"] if "undo" in r else 45 if w == "home" else 0 for p in P.values() for r in p[w]]; print(f"  {w:9s} success {ci(M[w])}  steps back {np.mean(back):.0f}  done after (median) {np.median([after(r, s) for p in P.values() for r in p[w] if r['success']]):.0f}")
-        for x, y in (("rule", "straight"), ("rule", "home"), ("undo", "home"), ("rule", "undo")): print(f"  {x} minus {y}: {ci(M[x] - M[y])}")
-        for x in ("rule", "undo"):   # time, where both got there from the same start
-            d = [np.mean(q) for p in P.values() if (q := [after(next(r for r in p[x] if r["id"].endswith(h["id"][-3:])), s) - after(h, s) for h in p["home"] if h["success"] and next(r for r in p[x] if r["id"].endswith(h["id"][-3:]))["success"]])]
-            print(f"  {x} against home, steps to done where both succeed: {ci(d)} over {len(d)} pairs")
+        P = {k: v for k, v in P.items() if all(len(v[w]) == n for w in W)}; M = {w: np.array([100 * np.mean([r["success"] for r in p[w]]) for p in P.values()]) for w in W}; print(f"\nnew order at step {s}, {len(P)} complete pairs")
+        for w in W: back = [r["undo"]["steps"] if "undo" in r else 45 if w.startswith("home") else 0 for p in P.values() for r in p[w]]; print(f"  {w:9s} success {ci(M[w])}  steps back {np.mean(back):.0f}  done after (median) {np.median([after(r, s) for p in P.values() for r in p[w] if r['success']]):.0f}")
+        for x, y in (("undo", "straight"), ("undo", "homepose"), ("undo", "home"), ("homepose", "home")):
+            if x in W and y in W: print(f"  {x} minus {y}: {ci(M[x] - M[y])}")
+        for y in ("homepose", "home"):   # time, where both got there from the same start
+            if y not in W: continue
+            d = [np.mean(q) for p in P.values() if (q := [after(u, s) - after(h, s) for u in p["undo"] for h in p[y] if u["success"] and h["success"] and u["id"].split("|")[4] == h["id"].split("|")[4]])]
+            print(f"  undo against {y}, steps to done where both succeed: {ci(d)} over {len(d)} pairs")
 
 
 dict(pilot=pilot, confirm=confirm)[sys.argv[1]]()

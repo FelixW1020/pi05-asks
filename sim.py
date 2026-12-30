@@ -5,7 +5,7 @@
 One line per episode in, one line out, written as soon as it ends; episodes already in RESULTS are skipped, so a stopped run
 can be started again. A job: id, bddl (path), init (path), init_id, prompt or vectors ("file.npz:key"), goals {name: [predicates]},
 stop_on (goal name that ends the episode), and optionally max_steps, k (action samples per look), seed, video (path),
-switch {step, prompt or vectors, stop_on, retreat (steps to back off first), how (home, lift, open or undo), max_steps (steps allowed after it);
+switch {step, prompt or vectors, stop_on, retreat (steps to back off first), how (home, homepose: the hand's angle too, lift, open or undo), max_steps (steps allowed after it);
 for undo: frac (share of the way to play backwards), until (stop when words_count reaches this), menu and out (save the plans for these instructions where pi0.5 takes over)},
 probe {until, menu, out}: at every look up to step `until`, also save the draws for each instruction in `menu` (file.npz)."""
 import json, math, multiprocessing as mp, os, queue, sys, time, traceback
@@ -63,7 +63,7 @@ def episode(env, client, j):
     goals = j["goals"]; first = {n: 0 for n, g in goals.items() if true(g)}; start_true = sorted(first)
     say, stop, limit, sw = words(j), j.get("stop_on"), j.get("max_steps", 300), j.get("switch")
     k, plan, frames, spread, path, ms = j.get("k", 1), [], [], [], [], []
-    home = o["robot0_eef_pos"].copy(); back = 0; t = 0; end = None; draw0 = None; pr, seen = j.get("probe"), {}
+    home, home_q = o["robot0_eef_pos"].copy(), o["robot0_eef_quat"].copy(); back = 0; t = 0; end = None; draw0 = None; pr, seen = j.get("probe"), {}
     hist, undo, info, ask = [], [], {}, lambda menu, k: np.asarray(client.infer(dict(obs=look(o), k=k, seed=[j.get("seed", 0), j["init_id"], t], prompts=menu))["actions"], np.float32)
     while t < limit:
         if sw and t == sw["step"]:
@@ -85,8 +85,9 @@ def episode(env, client, j):
             if wait or info["waited"] > 90 or (len(undo) == 1 and near(0) < 0.015): undo.pop(0)
         elif back > 0:   # open the hand, lift, go back to where the arm started
             here = o["robot0_eef_pos"]; up = np.array([here[0], here[1], home[2]]); how = sw.get("how", "home")   # open: only the hand opens; lift: and it rises to starting height; home: and it returns
-            aim = here if how == "open" else home if how == "home" and back < sw["retreat"] - 12 else up
+            aim = here if how == "open" else home if how.startswith("home") and back < sw["retreat"] - 12 else up
             a = np.r_[np.clip((aim - here) * 15, -1, 1), 0, 0, 0, -1.0]; back -= 1
+            if how == "homepose": a = toward(o, aim, home_q, -1.0)
         else:
             if not plan:
                 r = client.infer(dict(obs=look(o), k=k, seed=[j.get("seed", 0), j["init_id"], t], **say))
