@@ -60,3 +60,9 @@ The first round moved the question from "can the robot tell?" (no, the text can)
 **The 40 harder sentences correct the first round (30 Dec 12:05, robot episodes still running).** A chat model and bge both name the right task for 40 of 40. But bge's distance, 0.99 on the first 20 rewordings, was
 mostly measuring unusual wording: with the demo's cut of 0.905 the arm would ask about 27 of these 40 clear sentences. See the table of the text signals against the harder set below.
 *Own mistakes:* importing `jobs.py` made a folder named after the first argument, which blocked a results file; Hugging Face limited the machine's requests, so stored models are now used offline.
+
+**clear, done 30 Dec 12:28 (400 episodes, no errors).** Robot right 74 %, another trained task done instead 22 %. Worst: everything about pushing the plate (10 to 30 %), "the second drawer down needs to be open" (20 %).
+- *Two opinions passes the mark set beforehand:* the share of the 16 draws that look like another task than the one the chat model reads predicts failure with AUROC 0.90 [0.85, 0.94], before the arm moves; lead over the best
+  text signal +0.28 [+0.15, +0.42]. The robot's plan alone does not pass: gap 0.76, nearest 0.72, votes 0.67.
+- *The cure is simpler than the alarm:* the chat model picks the right trained instruction for 40 of 40, and that instruction from the same starts works 98 % of the time instead of 74. Both need the list of known tasks.
+- For telling vague from clear, the robot's "nearest" falls from 0.91 to 0.65 on this harder set, as bge's distance does (0.99 to 0.72). The chat model's entropy holds best (0.98 to 0.90).
