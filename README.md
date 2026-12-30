@@ -7,6 +7,9 @@ Nothing here needs training.
 **1. If the task changes, go back to the start first.** Told a new task after 1.25 s, pi0.5 does it 36 % of the time. If the arm first opens its hand, rises and returns to where it began, 86 %.
 Opening the hand alone does nothing. All 90 pairs of tasks, pass mark written down before the run (at least 20 points better).
 
+**So pi0.5 can follow the new order, but struggles to start it from the middle of a move.** Same model, same words; only where the arm starts from has changed. It is not simply finishing the old task either: of the 116 misses, it completed
+the old task in 41 and neither task in 75. Going back also resets what the cameras see, so this does not separate the arm's position from its view.
+
 ![Straight on above, back to the start below](docs/back-to-start.gif)
 
 ![Changing the task halfway](docs/backoff.png)
