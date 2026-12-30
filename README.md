@@ -10,6 +10,16 @@ Opening the hand alone does nothing. All 90 pairs of tasks, pass mark written do
 **So pi0.5 can follow the new order, but struggles to start it from the middle of a move.** Same model, same words; only where the arm starts from has changed. It is not simply finishing the old task either: of the 116 misses, it completed
 the old task in 41 and neither task in 75. Going back also resets what the cameras see, so this does not separate the arm's position from its view.
 
+**The hand's angle matters as much as its place.** The return above only brings back the hand's position. On 45 pairs not used before, two starts each, turning the hand back to its starting angle as well does much better, most of all after a longer move:
+
+| new task after | carry straight on | back to position | back to position and angle | undo own movements |
+|---|---|---|---|---|
+| 1.25 s | 29 % | 82 % | **97 %** | 93 % |
+| 3 s | 20 % | 57 % | **91 %** | 93 % |
+
+"Undo" plays the arm's own movements backwards and puts a held object down where it was taken. It does about as well as going straight back and finishes 0.5 to 1.2 s sooner, but it narrowly missed the mark set beforehand
+(not more than 10 points worse, with certainty, at 1.25 s: the interval is -11 to +3). Stopping the undo early, once the plans under the old and new words differ, did not pay off.
+
 ![Straight on above, back to the start below](docs/back-to-start.gif)
 
 ![Changing the task halfway](docs/backoff.png)
@@ -38,6 +48,8 @@ Where the robot has a habit it is confident and wrong. The chat model alone does
 (6 task pairs, 48 trials). I found that paper after my runs. This repository repeats the result on all 90 task pairs, splits the move into its parts (the hand alone does nothing, the return does most), and applies it to
 late answers. Others change the policy or steer it instead: [DeRail](https://arxiv.org/abs/2611.28803), [Causeway](https://arxiv.org/abs/2609.30913), [Talk2Switch](https://arxiv.org/abs/2612.37610) (which also rewrites
 instructions into trained wording) and [SwitchVLA](https://arxiv.org/abs/2506.03574). I have not searched as thoroughly for earlier work on points 2 and 4.
+
+[Backtrack](https://arxiv.org/abs/2610.32941) already plays a frozen policy's movements backwards, hand included, after a failure predicted by a trained head.
 
 ## Run it
 Linux, NVIDIA GPU with 24 GB (used: L40S and L4). `setup.sh sim` installs everything; `jobs.py` and `more.py` write the episode lists; `up.sh` starts pi0.5; `queue.sh probe answer clear late backoff` plays them.

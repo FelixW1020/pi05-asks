@@ -115,3 +115,18 @@ back is worse than expected, most of all after 3 s: the last quarter of the way 
 - 720 episodes: the 45 unused pairs, starts 12 and 13, straight / home / homepose / undo. *Counts as better than going back* if, at both steps, undo (a) beats straight on by at least 20 points, interval above zero; (b) is not worse than
   homepose by more than 10 points at the lower end of the interval; (c) is done sooner than homepose where both succeed, interval below zero. "More successful" is only said where the interval against homepose is above zero.
 - Extra, only to look: new order at step 100, when the first task is often finished or nearly so (135 episodes, start 12, straight / homepose / undo).
+
+**Confirmation, done 30 Dec 17:38 (720 + 135 episodes, no errors).** 45 unused pairs, two new starts each, success in %, intervals over pairs.
+
+| new order at | straight on | position only ("home") | position and angle ("homepose") | undo | undo minus homepose | done sooner than homepose |
+|---|---|---|---|---|---|---|
+| step 25 | 29 | 82 | 97 | 93 | -3 [-11, +3] | 23 steps [17, 28] |
+| step 60 | 20 | 57 | 91 | 93 | +2 [-4, +10] | 10 steps [6, 16] |
+| step 100 (45 episodes a way, only to look) | 16 | - | 82 | 82 | 0 [-9, +9] | -2 [-9, +5], no gain |
+
+- **The undo misses the mark set beforehand, narrowly.** (a) and (c) hold at both steps; (b) fails at step 25, where the interval reaches -11 and -10 was allowed. So: about as successful as going straight back to the full starting pose, and 0.5
+  to 1.2 s sooner, but "not worse" is not shown at 1.25 s. The pilot's 90 of 90 became 168 of 180 on new pairs.
+- **What made the pilot look so good was my weak opponent.** Turning the hand back to its starting *angle*, and not only its position, is worth +14 points [3, 27] at step 25 and +34 [22, 47] at step 60. It was put in for fairness and was not
+  the question beforehand; the comparison was on unused pairs all the same. The second round's "back to the start" (86 and 69 %) was therefore the weaker move; Li et al.'s 98 and 90 % fit the full pose.
+- Putting the held object back brings nothing measurable here: homepose drops it and does as well.
+- At step 100 the undo fails mostly where the first task was already finished (5 of 8), and it takes longer.
