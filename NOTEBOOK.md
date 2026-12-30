@@ -72,3 +72,7 @@ mostly measuring unusual wording: with the demo's cut of 0.905 the arm would ask
 **backoff, done 14:11 (1,440 episodes, no errors).** *Confirmed by the rule above.* Straight / open / lift / back to start: step 25 36 / 31 / 48 / 86 %, step 60 26 / 32 / 40 / 69 %. Back to start minus straight on: +51 [41, 61]
 and +43 [34, 53]. Opening the hand alone: -5 [-11, +1] and +6 [-2, +13], so nothing. Rising helps some, the return does most. It fails most after "wine bottle on the rack" (28 to 31 %) and "open the middle
 drawer" (17 to 39 %); why was not looked into. Two kinds of GPU shared this run; the few episodes played on both ended differently in 3 of 20 cases (answer run 2 of 17, this run 1 of 3).
+
+**Correction, 30 Dec 15:50: the back-off fix was already published.** Before posting, a wider search found arXiv 2611.34280 (Wuhan University and others, 25 Nov 2026). Its "retreat-and-restart" row is the same move: pi0.5 in
+LIBERO-Goal 25.0 to 97.9 % at step 20 and 14.6 to 89.6 % at step 40, 48 trials over 6 pairs. My earlier statement that it was not tested came from reading only four papers that I already knew. Main text of that paper read word for
+word, the details of its retreat only through a summary. DeRail and Causeway, read again: neither tests it. *Lesson:* search for the fix itself, not only for papers on the problem, before running a confirmation.

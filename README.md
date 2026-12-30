@@ -27,8 +27,12 @@ Where the robot has a habit it is confident and wrong. The chat model alone does
 - Backing off costs up to 2.25 s. It cannot undo what is done: after "open the middle drawer" or "wine bottle on the rack" it still fails 6 or 7 times out of 10.
 - 3 and 4 need the list of tasks the robot knows.
 - 22 vague and 60 reworded sentences, all written by one author, who also decided what each could mean. Answers are perfect and instant.
-- Mid-task changes have been studied with the same model and scenes: [DeRail](https://arxiv.org/abs/2611.28803) (34 % to 44 % at 1.25 s), [Causeway](https://arxiv.org/abs/2609.30913) (30 % to 61 % at 1.5 s). Their protocols differ
-  in details, so compare the size, not the points. Neither tests going back to the start, nor do [Talk2Switch](https://arxiv.org/abs/2612.37610) and [Heed](https://arxiv.org/abs/2611.41246), as far as I could find.
+
+## What was known before
+**Going back to the start is not my idea, nor new.** [Li et al., November 2026](https://arxiv.org/abs/2611.34280) test the same scripted return with pi0.5 in LIBERO-Goal: 25 % to 98 % when the task changes at step 20, 15 % to 90 % at step 40
+(6 task pairs, 48 trials). I found that paper after my runs. This repository repeats the result on all 90 task pairs, splits the move into its parts (the hand alone does nothing, the return does most), and applies it to
+late answers. Others change the policy or steer it instead: [DeRail](https://arxiv.org/abs/2611.28803), [Causeway](https://arxiv.org/abs/2609.30913), [Talk2Switch](https://arxiv.org/abs/2612.37610) (which also rewrites
+instructions into trained wording) and [SwitchVLA](https://arxiv.org/abs/2506.03574). I have not searched as thoroughly for earlier work on points 2 and 4.
 
 ## Run it
 Linux, NVIDIA GPU with 24 GB (used: L40S and L4). `setup.sh sim` installs everything; `jobs.py` and `more.py` write the episode lists; `up.sh` starts pi0.5; `queue.sh probe answer clear late backoff` plays them.
