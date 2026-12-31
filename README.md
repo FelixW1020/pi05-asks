@@ -8,6 +8,10 @@ from interruptible import Interruptible
 policy = Interruptible(WebsocketClientPolicy(host, port))   # the rest of your openpi loop stays as it is
 ```
 
+![The same order, changed after 3 seconds: pi0.5 above, pi0.5 with the line below](docs/one-line.gif)
+
+*One of three examples in the [full video](docs/one-line.mp4), at normal speed. They were picked to show the difference; the table has every try.*
+
 | New instruction 3 s into a move | openpi's own server, unchanged | my server |
 |---|---|---|
 | pi0.5 as it is | 11 of 45 (24 %) | 9 of 45 (20 %) |
@@ -76,5 +80,5 @@ instructions into trained wording) and [SwitchVLA](https://arxiv.org/abs/2506.03
 
 ## Run it
 Linux, NVIDIA GPU with 24 GB (used: L40S and L4). `setup.sh sim` installs everything; `jobs.py` and `more.py` write the episode lists; `up.sh` starts pi0.5; `queue.sh probe answer clear late backoff` plays them.
-`try_interruptible.py` tests the one line. `signals.py`, `words.py`, `compare.py`, `clear.py`, `answers.py`, `late.py` and `backoff.py` give the numbers, `plots.py` the charts. Compact results are in `results/`.
+`try_interruptible.py` tests the one line, `stock.sh` does it on openpi's own server, and `film_line.py`, `redraw.py` and `make_video3.py` make its video. `signals.py`, `words.py`, `compare.py`, `clear.py`, `answers.py`, `late.py` and `backoff.py` give the numbers, `plots.py` the charts. Compact results are in `results/`.
 `NOTEBOOK.md` has both designs as written before their runs, and what went wrong.
