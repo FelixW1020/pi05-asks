@@ -136,4 +136,7 @@ was picked because the tilted wrist is easy to see, not at random.
 
 **The one line, 30 Dec 19:45** (`interruptible.py`, `try_interruptible.py`). Goal: anyone's openpi loop, unchanged, with one line around the policy. 45 pairs of the last test, start 14 (used for the first time), new order at step 60, openpi's rhythm
 (one look, five moves). With the line 38 of 45, without 9 of 45; difference 64 points [49, 78], resampling pairs. Less than the 91 % of the third round, where the way back was steered at every step instead of every fifth. Median way back 35 moves.
-To do: the same against openpi's own server (`STOCK=1`), since `serve.py` is mine.
+
+
+**The one line on openpi's own server, 30 Dec 20:24** (`stock.sh`: `scripts/serve_policy.py --env LIBERO`, commit 215abfb, not changed). Same 45 pairs and start: with the line 36 of 45, without 11 of 45, difference 56 points [38, 71]. No errors in 90 runs.
+openpi's server draws its own noise, so single pairs differ from the run on my server; the totals agree. This is a check that the line works there, not a second independent sample: the pairs and the start are the same.

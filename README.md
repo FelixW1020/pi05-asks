@@ -8,22 +8,23 @@ from interruptible import Interruptible
 policy = Interruptible(WebsocketClientPolicy(host, port))   # the rest of your openpi loop stays as it is
 ```
 
-| New instruction 3 s into a move | Does the new task |
-|---|---|
-| pi0.5 as it is | 9 of 45 (20 %) |
-| **with the line** | **38 of 45 (84 %)** |
+| New instruction 3 s into a move | openpi's own server, unchanged | my server |
+|---|---|---|
+| pi0.5 as it is | 11 of 45 (24 %) | 9 of 45 (20 %) |
+| **with the line** | **36 of 45 (80 %)** | **38 of 45 (84 %)** |
 
 When the prompt changes, the arm opens its hand, goes back to the position and wrist angle it started from (about 2 s), and only then does pi0.5 get the new words. Copy [`interruptible.py`](interruptible.py), 60 lines that need only numpy.
 It is written for LIBERO's Franka; for another arm, write three small methods. **On a real robot, check first that going straight back is safe and that a held object may be dropped.** Tried in simulation only.
 
-(45 pairs of the ten LIBERO-Goal tasks, one start each, openpi's own loop. The gain is 64 points, 95 % interval 49 to 78. It costs time, and it lost one pair that pi0.5 alone managed.)
+(The same 45 pairs of the ten LIBERO-Goal tasks both times, one start each, in openpi's own rhythm of one look and five moves. On openpi's server the gain is 56 points, 95 % interval 38 to 71; on mine 64, 49 to 78.
+Going back costs about 2 s. `stock.sh` repeats the first column.)
 
 The rest of this page is the study behind it.
 
 # When should a robot ask, and what should it do with the answer?
 
 pi0.5 always does *something*. Told to "move the bowl", it puts it on the plate 10 times out of 10 and never wonders
-whether you meant the stove. This project tests what helps: 6,266 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
+whether you meant the stove. This project tests what helps: 6,356 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
 Nothing here needs training.
 
 **1. If the task changes, go back to the start first.** Told a new task after 1.25 s, pi0.5 does it 36 % of the time. If the arm first opens its hand, rises and returns to where it began, 86 %.

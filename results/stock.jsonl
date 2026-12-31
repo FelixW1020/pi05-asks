@@ -1,0 +1,90 @@
+{"id": "open the middle drawer of the cabinet|put the bowl on the plate|True|14", "success": true, "steps": 169, "back": 35, "sec": 116.1}
+{"id": "open the middle drawer of the cabinet|put the bowl on the stove|True|14", "success": true, "steps": 180, "back": 35, "sec": 23.6}
+{"id": "open the middle drawer of the cabinet|put the wine bottle on the rack|True|14", "success": false, "steps": 405, "back": 35, "sec": 149.9}
+{"id": "open the middle drawer of the cabinet|put the wine bottle on the rack|False|14", "success": false, "steps": 405, "back": 0, "sec": 152.7}
+{"id": "open the middle drawer of the cabinet|put the bowl on the plate|False|14", "success": false, "steps": 405, "back": 0, "sec": 153.1}
+{"id": "open the middle drawer of the cabinet|turn on the stove|True|14", "success": true, "steps": 198, "back": 35, "sec": 25.0}
+{"id": "open the middle drawer of the cabinet|put the bowl on top of the cabinet|True|14", "success": true, "steps": 176, "back": 35, "sec": 23.6}
+{"id": "open the middle drawer of the cabinet|put the bowl on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.4}
+{"id": "open the top drawer and put the bowl inside|put the wine bottle on the rack|True|14", "success": true, "steps": 227, "back": 30, "sec": 31.6}
+{"id": "open the middle drawer of the cabinet|turn on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.0}
+{"id": "open the middle drawer of the cabinet|put the bowl on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.9}
+{"id": "open the top drawer and put the bowl inside|put the wine bottle on the rack|False|14", "success": true, "steps": 250, "back": 0, "sec": 38.2}
+{"id": "open the top drawer and put the bowl inside|open the middle drawer of the cabinet|True|14", "success": false, "steps": 405, "back": 25, "sec": 55.9}
+{"id": "open the top drawer and put the bowl inside|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 60.2}
+{"id": "open the top drawer and put the bowl inside|push the plate to the front of the stove|True|14", "success": false, "steps": 405, "back": 25, "sec": 58.5}
+{"id": "open the top drawer and put the bowl inside|push the plate to the front of the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.2}
+{"id": "push the plate to the front of the stove|put the wine bottle on top of the cabinet|True|14", "success": true, "steps": 182, "back": 40, "sec": 23.9}
+{"id": "open the top drawer and put the bowl inside|put the cream cheese in the bowl|True|14", "success": false, "steps": 405, "back": 35, "sec": 54.2}
+{"id": "open the top drawer and put the bowl inside|put the cream cheese in the bowl|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.1}
+{"id": "push the plate to the front of the stove|turn on the stove|True|14", "success": true, "steps": 169, "back": 40, "sec": 20.7}
+{"id": "push the plate to the front of the stove|put the wine bottle on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.9}
+{"id": "push the plate to the front of the stove|open the top drawer and put the bowl inside|True|14", "success": true, "steps": 274, "back": 40, "sec": 36.8}
+{"id": "push the plate to the front of the stove|turn on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.5}
+{"id": "push the plate to the front of the stove|put the cream cheese in the bowl|True|14", "success": true, "steps": 193, "back": 40, "sec": 24.8}
+{"id": "push the plate to the front of the stove|open the top drawer and put the bowl inside|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.5}
+{"id": "put the bowl on the plate|put the wine bottle on top of the cabinet|True|14", "success": true, "steps": 193, "back": 40, "sec": 26.5}
+{"id": "push the plate to the front of the stove|put the cream cheese in the bowl|False|14", "success": false, "steps": 405, "back": 0, "sec": 56.9}
+{"id": "put the bowl on the plate|put the wine bottle on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.2}
+{"id": "put the bowl on the plate|put the bowl on top of the cabinet|True|14", "success": false, "steps": 405, "back": 40, "sec": 55.2}
+{"id": "put the bowl on the plate|put the bowl on the stove|True|14", "success": true, "steps": 228, "back": 40, "sec": 30.9}
+{"id": "put the bowl on the plate|put the bowl on top of the cabinet|False|14", "success": true, "steps": 356, "back": 0, "sec": 51.6}
+{"id": "put the bowl on the plate|turn on the stove|True|14", "success": true, "steps": 170, "back": 40, "sec": 21.5}
+{"id": "put the bowl on the plate|open the middle drawer of the cabinet|True|14", "success": true, "steps": 229, "back": 35, "sec": 29.7}
+{"id": "put the bowl on the plate|put the bowl on the stove|False|14", "success": true, "steps": 315, "back": 0, "sec": 45.8}
+{"id": "put the bowl on the plate|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.9}
+{"id": "put the bowl on the plate|put the cream cheese in the bowl|False|14", "success": true, "steps": 243, "back": 0, "sec": 36.0}
+{"id": "put the bowl on the plate|put the cream cheese in the bowl|True|14", "success": false, "steps": 405, "back": 40, "sec": 54.4}
+{"id": "put the bowl on the plate|turn on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.1}
+{"id": "put the bowl on the stove|open the middle drawer of the cabinet|True|14", "success": true, "steps": 199, "back": 25, "sec": 27.1}
+{"id": "put the bowl on the stove|put the wine bottle on top of the cabinet|True|14", "success": true, "steps": 167, "back": 25, "sec": 23.2}
+{"id": "put the bowl on the stove|put the wine bottle on the rack|True|14", "success": true, "steps": 209, "back": 25, "sec": 28.6}
+{"id": "put the bowl on the stove|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.0}
+{"id": "put the bowl on the stove|put the wine bottle on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.9}
+{"id": "put the bowl on the stove|put the wine bottle on the rack|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.0}
+{"id": "put the bowl on top of the cabinet|open the top drawer and put the bowl inside|True|14", "success": false, "steps": 405, "back": 25, "sec": 57.3}
+{"id": "put the bowl on top of the cabinet|push the plate to the front of the stove|True|14", "success": true, "steps": 209, "back": 20, "sec": 30.0}
+{"id": "put the bowl on top of the cabinet|open the top drawer and put the bowl inside|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.3}
+{"id": "put the bowl on top of the cabinet|put the bowl on the plate|False|14", "success": true, "steps": 87, "back": 0, "sec": 14.2}
+{"id": "put the bowl on top of the cabinet|push the plate to the front of the stove|False|14", "success": true, "steps": 162, "back": 0, "sec": 25.1}
+{"id": "put the bowl on top of the cabinet|put the bowl on the plate|True|14", "success": true, "steps": 286, "back": 25, "sec": 39.2}
+{"id": "put the bowl on top of the cabinet|open the middle drawer of the cabinet|True|14", "success": true, "steps": 207, "back": 20, "sec": 28.4}
+{"id": "put the bowl on top of the cabinet|put the wine bottle on the rack|True|14", "success": true, "steps": 195, "back": 20, "sec": 26.4}
+{"id": "put the bowl on top of the cabinet|put the bowl on the stove|False|14", "success": true, "steps": 101, "back": 0, "sec": 16.6}
+{"id": "put the bowl on top of the cabinet|put the bowl on the stove|True|14", "success": true, "steps": 228, "back": 20, "sec": 31.7}
+{"id": "put the bowl on top of the cabinet|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.5}
+{"id": "put the cream cheese in the bowl|turn on the stove|True|14", "success": true, "steps": 162, "back": 30, "sec": 21.0}
+{"id": "put the cream cheese in the bowl|put the bowl on the plate|True|14", "success": true, "steps": 163, "back": 30, "sec": 22.9}
+{"id": "put the bowl on top of the cabinet|put the wine bottle on the rack|False|14", "success": false, "steps": 405, "back": 0, "sec": 58.1}
+{"id": "put the cream cheese in the bowl|push the plate to the front of the stove|True|14", "success": true, "steps": 196, "back": 30, "sec": 26.6}
+{"id": "put the cream cheese in the bowl|turn on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.3}
+{"id": "put the cream cheese in the bowl|put the bowl on the plate|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.8}
+{"id": "put the cream cheese in the bowl|push the plate to the front of the stove|False|14", "success": true, "steps": 283, "back": 0, "sec": 42.9}
+{"id": "put the wine bottle on the rack|open the middle drawer of the cabinet|True|14", "success": true, "steps": 201, "back": 30, "sec": 27.1}
+{"id": "put the wine bottle on the rack|put the bowl on top of the cabinet|True|14", "success": true, "steps": 176, "back": 30, "sec": 24.2}
+{"id": "put the wine bottle on the rack|put the cream cheese in the bowl|True|14", "success": true, "steps": 180, "back": 30, "sec": 24.0}
+{"id": "put the wine bottle on the rack|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.0}
+{"id": "put the wine bottle on the rack|put the bowl on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 60.4}
+{"id": "put the wine bottle on the rack|push the plate to the front of the stove|True|14", "success": true, "steps": 226, "back": 30, "sec": 30.4}
+{"id": "put the wine bottle on the rack|put the cream cheese in the bowl|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.2}
+{"id": "put the wine bottle on the rack|put the wine bottle on top of the cabinet|False|14", "success": true, "steps": 123, "back": 0, "sec": 18.9}
+{"id": "put the wine bottle on the rack|put the wine bottle on top of the cabinet|True|14", "success": true, "steps": 180, "back": 30, "sec": 23.6}
+{"id": "put the wine bottle on the rack|push the plate to the front of the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.2}
+{"id": "put the wine bottle on top of the cabinet|put the bowl on the stove|True|14", "success": true, "steps": 283, "back": 20, "sec": 39.2}
+{"id": "put the wine bottle on top of the cabinet|open the top drawer and put the bowl inside|True|14", "success": false, "steps": 405, "back": 20, "sec": 58.8}
+{"id": "put the wine bottle on top of the cabinet|put the bowl on the stove|False|14", "success": false, "steps": 405, "back": 0, "sec": 60.4}
+{"id": "put the wine bottle on top of the cabinet|open the top drawer and put the bowl inside|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.7}
+{"id": "turn on the stove|open the middle drawer of the cabinet|True|14", "success": true, "steps": 214, "back": 40, "sec": 27.8}
+{"id": "put the wine bottle on top of the cabinet|put the wine bottle on the rack|True|14", "success": false, "steps": 405, "back": 20, "sec": 56.2}
+{"id": "turn on the stove|put the wine bottle on top of the cabinet|True|14", "success": true, "steps": 183, "back": 40, "sec": 23.2}
+{"id": "put the wine bottle on top of the cabinet|put the wine bottle on the rack|False|14", "success": false, "steps": 405, "back": 0, "sec": 57.7}
+{"id": "turn on the stove|open the middle drawer of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.5}
+{"id": "turn on the stove|push the plate to the front of the stove|True|14", "success": true, "steps": 267, "back": 40, "sec": 35.6}
+{"id": "turn on the stove|put the wine bottle on top of the cabinet|False|14", "success": false, "steps": 405, "back": 0, "sec": 59.9}
+{"id": "turn on the stove|put the bowl on top of the cabinet|True|14", "success": true, "steps": 189, "back": 45, "sec": 23.3}
+{"id": "turn on the stove|push the plate to the front of the stove|False|14", "success": true, "steps": 370, "back": 0, "sec": 54.3}
+{"id": "turn on the stove|open the top drawer and put the bowl inside|True|14", "success": true, "steps": 309, "back": 40, "sec": 41.2}
+{"id": "turn on the stove|put the cream cheese in the bowl|True|14", "success": true, "steps": 181, "back": 40, "sec": 23.5}
+{"id": "turn on the stove|put the bowl on top of the cabinet|False|14", "success": true, "steps": 405, "back": 0, "sec": 55.6}
+{"id": "turn on the stove|open the top drawer and put the bowl inside|False|14", "success": false, "steps": 405, "back": 0, "sec": 46.3}
+{"id": "turn on the stove|put the cream cheese in the bowl|False|14", "success": false, "steps": 405, "back": 0, "sec": 31.1}
