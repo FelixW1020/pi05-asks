@@ -1,7 +1,29 @@
+# Change your mind while the robot is moving: one line for pi0.5
+
+[pi0.5](https://github.com/Physical-Intelligence/openpi), Physical Intelligence's open robot model, gets lost when its instruction changes in the middle of a move. This line fixes most of that, without training:
+
+```python
+from interruptible import Interruptible
+
+policy = Interruptible(WebsocketClientPolicy(host, port))   # the rest of your openpi loop stays as it is
+```
+
+| New instruction 3 s into a move | Does the new task |
+|---|---|
+| pi0.5 as it is | 9 of 45 (20 %) |
+| **with the line** | **38 of 45 (84 %)** |
+
+When the prompt changes, the arm opens its hand, goes back to the position and wrist angle it started from (about 2 s), and only then does pi0.5 get the new words. Copy [`interruptible.py`](interruptible.py), 60 lines that need only numpy.
+It is written for LIBERO's Franka; for another arm, write three small methods. **On a real robot, check first that going straight back is safe and that a held object may be dropped.** Tried in simulation only.
+
+(45 pairs of the ten LIBERO-Goal tasks, one start each, openpi's own loop. The gain is 64 points, 95 % interval 49 to 78. It costs time, and it lost one pair that pi0.5 alone managed.)
+
+The rest of this page is the study behind it.
+
 # When should a robot ask, and what should it do with the answer?
 
-Physical Intelligence's open robot model [pi0.5](https://github.com/Physical-Intelligence/openpi) always does *something*. Told to "move the bowl", it puts it on the plate 10 times out of 10 and never wonders
-whether you meant the stove. This project tests what helps: 6,176 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
+pi0.5 always does *something*. Told to "move the bowl", it puts it on the plate 10 times out of 10 and never wonders
+whether you meant the stove. This project tests what helps: 6,266 simulated episodes in LIBERO-Goal, a scene with one table and ten trained tasks, where only the instruction says what to do.
 Nothing here needs training.
 
 **1. If the task changes, go back to the start first.** Told a new task after 1.25 s, pi0.5 does it 36 % of the time. If the arm first opens its hand, rises and returns to where it began, 86 %.
@@ -53,5 +75,5 @@ instructions into trained wording) and [SwitchVLA](https://arxiv.org/abs/2506.03
 
 ## Run it
 Linux, NVIDIA GPU with 24 GB (used: L40S and L4). `setup.sh sim` installs everything; `jobs.py` and `more.py` write the episode lists; `up.sh` starts pi0.5; `queue.sh probe answer clear late backoff` plays them.
-`signals.py`, `words.py`, `compare.py`, `clear.py`, `answers.py`, `late.py` and `backoff.py` give the numbers, `plots.py` the charts. Compact results are in `results/`.
+`try_interruptible.py` tests the one line. `signals.py`, `words.py`, `compare.py`, `clear.py`, `answers.py`, `late.py` and `backoff.py` give the numbers, `plots.py` the charts. Compact results are in `results/`.
 `NOTEBOOK.md` has both designs as written before their runs, and what went wrong.

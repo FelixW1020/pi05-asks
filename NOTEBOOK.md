@@ -133,3 +133,7 @@ back is worse than expected, most of all after 3 s: the last quarter of the way 
 
 **Second video, 30 Dec 17:50** (`make_video2.py`): one pair, three ways. Of three pairs filmed, one replayed differently (position only worked on "bowl on the stove, then wine bottle on the rack"), so it is not shown as a failure. The one shown
 was picked because the tilted wrist is easy to see, not at random.
+
+**The one line, 30 Dec 19:45** (`interruptible.py`, `try_interruptible.py`). Goal: anyone's openpi loop, unchanged, with one line around the policy. 45 pairs of the last test, start 14 (used for the first time), new order at step 60, openpi's rhythm
+(one look, five moves). With the line 38 of 45, without 9 of 45; difference 64 points [49, 78], resampling pairs. Less than the 91 % of the third round, where the way back was steered at every step instead of every fifth. Median way back 35 moves.
+To do: the same against openpi's own server (`STOCK=1`), since `serve.py` is mine.
