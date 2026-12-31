@@ -140,3 +140,6 @@ was picked because the tilted wrist is easy to see, not at random.
 
 **The one line on openpi's own server, 30 Dec 20:24** (`stock.sh`: `scripts/serve_policy.py --env LIBERO`, commit 215abfb, not changed). Same 45 pairs and start: with the line 36 of 45, without 11 of 45, difference 56 points [38, 71]. No errors in 90 runs.
 openpi's server draws its own noise, so single pairs differ from the run on my server; the totals agree. This is a check that the line works there, not a second independent sample: the pairs and the start are the same.
+
+**Video of the one line, 30 Dec 22:30** (`film_line.py`, `redraw.py`, `make_video3.py`, docs/one-line.mp4). Three of the pairs where plain pi0.5 fails and the line succeeds, picked for that; openpi's own server, true speed. Of five pairs filmed again,
+plain pi0.5 did one this time (cream cheese, then the stove), so that one is not shown. The numbers at the end are the full 45 pairs.
