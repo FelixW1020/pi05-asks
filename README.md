@@ -19,7 +19,7 @@ It is written for LIBERO's Franka; for another arm, write three small methods. *
 (The same 45 pairs of the ten LIBERO-Goal tasks both times, one start each, in openpi's own rhythm of one look and five moves. On openpi's server the gain is 56 points, 95 % interval 38 to 71; on mine 64, 49 to 78.
 Going back costs about 2 s. `stock.sh` repeats the first column.)
 
-The rest of this page is the study behind it.
+Going back to the start is [not a new idea](#what-was-known-before); this makes it one line. The rest of this page is the study behind it.
 
 # When should a robot ask, and what should it do with the answer?
 
